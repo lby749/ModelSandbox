@@ -1,0 +1,8 @@
+{
+  "hooks_before": 0,
+  "hooks_after": 0,
+  "cancel_and_exception_logits_max_error": 0.0,
+  "completed_step_retained": true,
+  "decode_only_positions": 2,
+  "ordered_add_then_scale": true
+}

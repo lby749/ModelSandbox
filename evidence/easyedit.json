@@ -1,0 +1,32 @@
+{
+  "checkpoint": "ck-5fdcad7dd7f6479586833ce6060857cc",
+  "backend": "EasyEdit.apply_ft_to_model",
+  "source_snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+  "spec": {
+    "model": "tiny-bpe",
+    "prompt": "河流流向",
+    "target_new": "大海",
+    "controls": [
+      "春天的树木",
+      "山脉的高度"
+    ],
+    "layer": 1,
+    "steps": 2,
+    "lr": 0.0001
+  },
+  "resumable": false,
+  "metrics": [
+    {
+      "prompt": "河流流向",
+      "total_variation": 0.06499417871236801
+    },
+    {
+      "prompt": "春天的树木",
+      "total_variation": 0.0164911150932312
+    },
+    {
+      "prompt": "山脉的高度",
+      "total_variation": 0.010610481724143028
+    }
+  ]
+}

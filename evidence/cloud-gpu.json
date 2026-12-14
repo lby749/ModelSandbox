@@ -1,0 +1,13 @@
+{
+  "host": "Windows",
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "device": "cuda:0",
+  "job": "8bf7463aa0044555a0fb19f41b22e45f",
+  "captured_tokens": 5,
+  "capture_precision": "bf16",
+  "openssh_local_forward": true,
+  "notebook_export_bytes": 8097,
+  "completed_job_survived_restart": true,
+  "google_hosted_session_tested": false
+}

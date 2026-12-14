@@ -1,0 +1,182 @@
+{
+  "mechanism": {
+    "job": "8793e8fc7a4047cebe92d2ed0e88f896",
+    "spec": {
+      "model": "tiny",
+      "checkpoint": "ck-07853f930d644f319750d8d3397b0ba6",
+      "prompt": "山河之间",
+      "address": "L2N1135",
+      "target": 5290
+    },
+    "runs": [
+      {
+        "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "key": "tiny",
+        "ids": [
+          1,
+          2783,
+          4206,
+          1049,
+          7498
+        ],
+        "p": 6.566805677721277e-05,
+        "ablation_delta": -4.972098395228386e-07,
+        "activation": 0.8054705858230591,
+        "logit_gradient": -0.004341159947216511
+      },
+      {
+        "snapshot": "bf1376c60a69061cd227d49129aedb9a5069c7aeae874d537f15889d7df9ffd5",
+        "key": "ck-07853f930d644f319750d8d3397b0ba6",
+        "ids": [
+          1,
+          2783,
+          4206,
+          1049,
+          7498
+        ],
+        "p": 5.968069672235288e-05,
+        "ablation_delta": -4.3792533688247204e-07,
+        "activation": 0.8198700547218323,
+        "logit_gradient": -0.00449532363563776
+      }
+    ],
+    "parameter_direction_delta_l2": 0.001788685447536409,
+    "differences": {
+      "p": -5.9873600548598915e-06,
+      "ablation_delta": 5.9284502640366554e-08,
+      "activation": 0.014399468898773193,
+      "logit_gradient": -0.0001541636884212494
+    }
+  },
+  "hypothesis": {
+    "id": "3e97b584a59c42acb770d626b44805cb",
+    "definition": {
+      "study": "0cc9ddf20b36466480aa5b3237edf9da",
+      "text": "零激活作为数值比较的空假设。",
+      "author": "验收脚本的预设零预测",
+      "method": "manual",
+      "generator_prompt": null,
+      "heldout_predictions": {
+        "远处是一片平原": 0.0,
+        "冬天河面结冰": 0.0
+      }
+    },
+    "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "address": {
+      "address": "L2N1135",
+      "snapshot_id": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "layer": 2,
+      "channel": 1135,
+      "flat_channel": 1135,
+      "expert": null,
+      "module_path": "transformer.h.2.mlp.c_proj",
+      "tensor_stage": "post_gelu",
+      "adapter": "eager-native-v1",
+      "index_base": 0
+    },
+    "unit": "prompt",
+    "examples": [
+      {
+        "prompt": "远处是一片平原",
+        "predicted": 0.0,
+        "observed": -0.1584835946559906,
+        "error": 0.1584835946559906
+      },
+      {
+        "prompt": "冬天河面结冰",
+        "predicted": 0.0,
+        "observed": -0.051015038043260574,
+        "error": 0.051015038043260574
+      }
+    ],
+    "mae": 0.10474931634962559,
+    "limitation": "事后录入预测，盲评须另行预注册。数值误差不证明单一语义。"
+  },
+  "training_with_intervention": {
+    "checkpoint": "ck-383dd49a82f14ccea3a38fd9a25781c5",
+    "source_snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "spec": {
+      "model": "tiny",
+      "method": "continue",
+      "texts": [
+        "山川之中有河流。"
+      ],
+      "steps": 1,
+      "lr": 0.0001,
+      "seed": 42,
+      "resume": null,
+      "address": "L0N1",
+      "amount": 0.1,
+      "training_rules": [
+        {
+          "address": "L0N1",
+          "op": "add",
+          "algorithm": null,
+          "parameters": {},
+          "value": 1.0,
+          "upper": 1,
+          "position": "last",
+          "phase": "prefill",
+          "source": null,
+          "source_position": 0
+        }
+      ],
+      "capture_every": 1
+    },
+    "metrics": [
+      {
+        "step": 1,
+        "loss": 5.435604572296143,
+        "grad_norm_before_clip": 10.375004768371582,
+        "lr": 0.0001,
+        "update_norm": 0.25113767280662336,
+        "train_sample": 0,
+        "tokens_per_second": 91.94060176479128,
+        "allocated_gpu_bytes": 0,
+        "activation": {
+          "before": 0.04805227741599083,
+          "after": 1.0480523109436035
+        }
+      }
+    ],
+    "resumable": true,
+    "trainable_parameters": 10011008
+  },
+  "live_cursor": {
+    "run": "4192f4e754964db69d387042a9a900c1",
+    "step": 1,
+    "last_seq": 15,
+    "last_position": 3,
+    "layers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb"
+  },
+  "plugin_panel": {
+    "type": "metrics",
+    "title": "记录摘要",
+    "items": [
+      {
+        "label": "已采集层",
+        "value": 4
+      },
+      {
+        "label": "事件数",
+        "value": 16
+      },
+      {
+        "label": "记录耗时（秒）",
+        "value": 0.15282639997894876
+      }
+    ]
+  },
+  "plugin_intervention_matches_builtin": true,
+  "scene_conflict": 409,
+  "exported_examples": [
+    "base-replay.zip",
+    "branch-replay.zip"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 583
+  },
+  "original_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "page_errors": [],
+  "compact_bf16": "bf16",
+  "saved": {
+    "profile": "full",
+    "precision": "bf16",
+    "budget_kib": 128
+  },
+  "reload": {
+    "profile": "full",
+    "precision": "bf16"
+  },
+  "run": "73b26cb4f23f4883bbdd6f076a2a28d4",
+  "overlay": "全栈\n运行记录 73b26cb · 输入「山河」\n完整 BF16 · 记录 142.2 KiB\n横放层栈 · 4 层 × 1,152 个通道",
+  "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013367\n量化读数 · 本行绝对误差上界 0.000030518Token 2 · 河\n逐 Token 激活\n4 / 4 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3906\nL0N581\n1.3359\nL3N491\n1.2813\nL1N437\n1.2578\nL2N558\n1.2578",
+  "record": {
+    "spec_capture": {
+      "profile": "full",
+      "precision": "bf16",
+      "budget_kib": 128,
+      "layers": null,
+      "channels": null,
+      "positions": null,
+      "every": 1,
+      "statistics_only": false,
+      "max_mib": 256
+    },
+    "full_storage": {
+      "profile": "full",
+      "precision": "bf16",
+      "version": 1,
+      "probabilities": "lossless FP32, full vocabulary",
+      "routing": "lossless",
+      "codec": "bitshuffle+zstd, adaptive dictionaries and chunk deduplication",
+      "activations_exact": false,
+      "quantization": "native BF16, round-to-nearest-even"
+    },
+    "stored_bytes": 145617
+  },
+  "restored_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 585
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "desktop-models-evidence-v1",
+  "captured_utc": "2026-11-20T19:05:10.8620715Z",
+  "source": "http://127.0.0.1:8877/api",
+  "method": "HTTP POST /api/experiments; GET /api/jobs/{job}; GET /api/runs/{run}",
+  "request": {
+    "backend": "native",
+    "prompt": "Hello.",
+    "capture": {
+      "layers": [
+        0
+      ]
+    },
+    "steps": 0
+  },
+  "serial_worker_queue": true,
+  "registered_count": 9,
+  "results": [
+    {
+      "model": "tiny",
+      "job": "c358f01077664b02a73fabfe7b16ec38",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "tiny",
+      "family": "gpt2",
+      "context": 512,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 7,
+      "seconds": 1.92817530001048,
+      "dtype": "float32",
+      "error": null
+    },
+    {
+      "model": "tiny-bpe",
+      "job": "15bb364b0b674f8998d01cb1dd5a5d7f",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "tiny-bpe",
+      "family": "gpt2",
+      "context": 512,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 3,
+      "seconds": 0.07042350000119768,
+      "dtype": "float32",
+      "error": null
+    },
+    {
+      "model": "qwen",
+      "job": "60de6e3adff14d32aadc8a9c1d396995",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "qwen",
+      "family": "qwen2",
+      "context": 32768,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 0.15612010000040755,
+      "dtype": "float32",
+      "error": null
+    },
+    {
+      "model": "gpa",
+      "job": "98772aadfdc04c788aeadace1936f939",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "gpa",
+      "family": "arkasr",
+      "context": 32768,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 0.18204699998022988,
+      "dtype": "float32",
+      "error": null
+    },
+    {
+      "model": "qwen35-0.8B",
+      "job": "030e8eb10a67494bbce5dce2920b3aad",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "qwen35-0.8B",
+      "family": "qwen3_5",
+      "context": 262144,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 0.9254138999967836,
+      "dtype": "bfloat16",
+      "error": null
+    },
+    {
+      "model": "qwen35-2B",
+      "job": "6a395dd1e72148b581a38c531f3f1f66",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "qwen35-2B",
+      "family": "qwen3_5",
+      "context": 262144,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 0.9325145999900997,
+      "dtype": "bfloat16",
+      "error": null
+    },
+    {
+      "model": "qwen35-4B",
+      "job": "0cf3191f58c64532ab28bbd1fcc98cbb",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "qwen35-4B",
+      "family": "qwen3_5",
+      "context": 262144,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 1.6116469999833498,
+      "dtype": "bfloat16",
+      "error": null
+    },
+    {
+      "model": "granite-moe",
+      "job": "316cd70273f8467d87aee780f1cb04f3",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "granite-moe",
+      "family": "granitemoe",
+      "context": 131072,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 0.4278571000031661,
+      "dtype": "bfloat16",
+      "error": null
+    },
+    {
+      "model": "gemma3-4b",
+      "job": "f0a59ced1fcb45bba198a948a020b42e",
+      "status": "complete",
+      "job_message": "计算完成",
+      "manifest_present": true,
+      "manifest_error": null,
+      "manifest_version": 1,
+      "manifest_model": "gemma3-4b",
+      "family": "gemma3",
+      "context": 131072,
+      "device": "cpu",
+      "resolved_backend": "transformers/eager; full-prefix recompute",
+      "requested_backend": "native",
+      "steps": 0,
+      "requested_capture_layers": [
+        0
+      ],
+      "observed_layers": [
+        0
+      ],
+      "prompt_length": 2,
+      "seconds": 1.9949866999813821,
+      "dtype": "bfloat16",
+      "error": null
+    }
+  ],
+  "notes": [
+    "During Qwen3.5-4B CPU loading, two status GETs timed out; later polls succeeded and the job completed.",
+    "All nine requested model jobs reached terminal status; each completed model has its real /api/runs/{id} manifest recorded."
+  ]
+}

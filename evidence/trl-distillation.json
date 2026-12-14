@@ -1,0 +1,51 @@
+{
+  "checkpoint": "ck-adf84f1b0b0241ba9bd9bc695662a358",
+  "path": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\checkpoints\\ck-adf84f1b0b0241ba9bd9bc695662a358",
+  "source_snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+  "spec": {
+    "model": "tiny-bpe",
+    "method": "distill",
+    "samples": [
+      {
+        "prompt": "河流向东"
+      },
+      {
+        "prompt": "群山之间"
+      }
+    ],
+    "steps": 1,
+    "lr": 0.0001,
+    "seed": 42
+  },
+  "metrics": [
+    {
+      "loss": 2.875295877456665,
+      "grad_norm": 1.4168570041656494,
+      "learning_rate": 0.0001,
+      "num_tokens": 14.0,
+      "completions/mean_length": 4.0,
+      "completions/min_length": 4.0,
+      "completions/max_length": 4.0,
+      "completions/clipped_ratio": 1.0,
+      "completions/mean_terminated_length": 0.0,
+      "completions/min_terminated_length": 0.0,
+      "completions/max_terminated_length": 0.0,
+      "entropy": 8.959753036499023,
+      "step_time": 0.06689580000238493,
+      "epoch": 1.0,
+      "step": 1
+    },
+    {
+      "train_runtime": 0.0891,
+      "train_samples_per_second": 22.442,
+      "train_steps_per_second": 11.221,
+      "total_flos": 0.0,
+      "train_loss": 2.875295877456665,
+      "epoch": 1.0,
+      "step": 1
+    }
+  ],
+  "resumable": false,
+  "backend": "DistillationTrainer",
+  "head": "causal-lm"
+}

@@ -1,0 +1,175 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 579
+  },
+  "original_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "page_errors": [],
+  "entry_buttons": [
+    "采集设置 · 轻量 INT8",
+    "采集设置 · INT8"
+  ],
+  "initial": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget": "128"
+  },
+  "saved": {
+    "profile": "compact",
+    "precision": "fp16",
+    "budget_kib": 32
+  },
+  "reload": {
+    "profile": "compact",
+    "precision": "fp16",
+    "budget": "32"
+  },
+  "run": "bf8184b852b4421bbf9638be8a9c21e7",
+  "overlay": "全栈\n运行记录 bf8184b · 输入「山河之间」\n轻量 FP16 · 每层抽样 341 通道 · 记录 28.4 KiB\n横放层栈 · 4 层 × 1,152 个通道",
+  "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.067031\n量化读数 · 本行绝对误差上界 0.00022097Token 4 · 间\n逐 Token 激活\n6 / 6 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n已采样通道 · 按 |激活|\nL1N612\n1.0305\nL3N270\n1.0059\nL2N1012\n0.91149\nL0N497\n0.90465\nL1N321\n0.90222",
+  "record": {
+    "version": 1,
+    "run": "bf8184b852b4421bbf9638be8a9c21e7",
+    "model": {
+      "key": "tiny",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "files": {
+        "model.safetensors": "fc7f190666cbdd3540a31c6b9ca873aa4cb4613a64b12d5d51901236d524d47a",
+        "config.json": "407f1efd78b1b9333e98d5a92fce86c1287a0ade1c6c88f9cb5df79e73fcea40",
+        "tokenizer.json": "cddafc24a9cd9592527164969e097f6b9357d65a74a9d44a1e1acadf19152924"
+      },
+      "family": "gpt2",
+      "layers": 4,
+      "width": 1152,
+      "experts": 1,
+      "expert_width": null,
+      "vocab": 8192,
+      "context": 512,
+      "path": "D:\\Desktop\\New folder (9)\\output\\strict_budget_1m\\model",
+      "stage": "post_gelu",
+      "adapter": "eager-native-v1",
+      "dtype": "float32",
+      "quantization": null,
+      "read_only": false
+    },
+    "spec": {
+      "model": "tiny",
+      "backend": "auto",
+      "prompt": "山河之间",
+      "input_ids": null,
+      "input_prompt_length": null,
+      "chat_source": null,
+      "rules": [],
+      "connections": [],
+      "parent": null,
+      "steps": 1,
+      "seed": 42,
+      "temperature": 1,
+      "top_k": 40,
+      "top_p": 1,
+      "capture": {
+        "profile": "compact",
+        "precision": "fp16",
+        "budget_kib": 32,
+        "layers": null,
+        "channels": null,
+        "positions": null,
+        "every": 1,
+        "statistics_only": false,
+        "max_mib": 256
+      },
+      "target": null,
+      "max_seconds": 1800
+    },
+    "device": "cpu",
+    "backend": "transformers/eager; full-prefix recompute",
+    "layers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ids": [
+      1,
+      2783,
+      4206,
+      1049,
+      7498,
+      4998
+    ],
+    "tokens": [
+      "<bos>",
+      "山",
+      "河",
+      "之",
+      "间",
+      "的"
+    ],
+    "prompt_length": 5,
+    "generated_text": "的",
+    "scale": 1.77753746509552,
+    "resolved_connections": [],
+    "resolved_rules": [],
+    "lens_execution": "not retained in compact profile",
+    "seconds": 0.7924806000082754,
+    "events": 8,
+    "capture_format": {
+      "profile": "compact",
+      "precision": "fp16",
+      "budget_kib": 32,
+      "channels_per_layer": 341,
+      "positions_saved": 6,
+      "probabilities": "top8+explicit_target",
+      "activation_scope": "sampled original coordinates",
+      "quantization": "per-layer, per-position, per-stage symmetric scaling"
+    },
+    "full_estimated_bytes": 509952,
+    "estimated_bytes": 32736,
+    "positions_per_second_including_capture": 7.571163256157117,
+    "stored_bytes": 29125
+  },
+  "prediction": "神经元\n预测\n训练\n研究\n\n输入位置 4 → 预测位置 5\n\n逐层 Lens 需要完整档采集。\n\n最终原始分布\n的 #4998\n28.206%\n。 #739\n9.990%\n， #8105\n8.408%\n和 #2067\n1.775%\n表 #6503\n1.479%\n是 #3683\n1.373%\n里 #7251\n1.065%\n都 #7180\n0.853%\n其余词表（Top 8 以外） 46.851%\n采样分布\n的 #4998\n42.698%\n。 #739\n15.123%\n， #8105\n12.728%\n和 #2067\n2.686%\n表 #6503\n2.239%\n是 #3683\n2.079%\n里 #7251\n1.613%\n都 #7180\n1.292%\n其余词表（Top 8 以外） 19.542%",
+  "full_option": {
+    "profile": "full",
+    "precision": "fp32",
+    "disabled": true,
+    "budget_control_count": 0
+  },
+  "restored_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 581
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "job": "d64020967bcf46e9b643a0902c871a7e",
+  "backend": "lm_eval.simple_evaluate",
+  "task": "arc_easy",
+  "limit": 4,
+  "snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+  "dataset_revision": "210d026faf9955653af8916fad021475a3f00453",
+  "results": {
+    "arc_easy": {
+      "name": "arc_easy",
+      "alias": "arc_easy",
+      "sample_len": 4,
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.0,
+      "acc_norm_stderr,none": "N/A"
+    }
+  },
+  "samples": {
+    "arc_easy": {
+      "original": 2376,
+      "effective": 4
+    }
+  }
+}

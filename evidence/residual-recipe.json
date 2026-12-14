@@ -1,0 +1,29 @@
+{
+  "recipe": "residual_median_add",
+  "passed": true,
+  "source": "D:\\Desktop\\New folder (8)\\Qwen35_EvilNeuron\\src\\steer.py",
+  "sha256": "b288dd30c9027a8bacfb1e6c1e1e1e633ce6c381c1961ac262dce0edd1f5f538",
+  "baseline": "c282748912ae403c9d1f90ee96c39fef",
+  "checks": [
+    {
+      "layer": 0,
+      "channel": 0,
+      "median": 1.5623693466186523,
+      "source_delta": 0.08100809340518784,
+      "applied_delta": 0.08100809340518784,
+      "all_position_probability_error": 0.0,
+      "branch": "99240cb585464c8495942a1cfa1f8b96"
+    },
+    {
+      "layer": 23,
+      "channel": 0,
+      "median": 132.34619140625,
+      "source_delta": 7.567004306024303,
+      "applied_delta": 7.567004306024303,
+      "all_position_probability_error": 0.0,
+      "branch": "dd770c7cd6834ee8ac83a04cf4499210"
+    }
+  ],
+  "prompt": "山间的河流向东流过平原。",
+  "snapshot": "a07ca715a9636a64557cf15ade4a583d7f53516ebbb6ace33efbf6f9c305e758"
+}

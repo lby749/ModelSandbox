@@ -1,0 +1,174 @@
+{
+  "base": "773430cb8e0a41a7b7e591d978cdb6cc",
+  "branch": "aef2371850dd4e7a9bd83f37011d02de",
+  "address": "L2N1135",
+  "position": 9,
+  "activation": [
+    1.5040825605392456,
+    0.0
+  ],
+  "compare": {
+    "target": 5290,
+    "before": 0.05265609547495842,
+    "after": 0.05277608335018158,
+    "delta": 0.00011998787522315979,
+    "total_variation": 0.004600107669830322,
+    "first_divergence": null,
+    "position": 9
+  },
+  "mcp_run": "662694bfd8e54e50941fbe725bfc40ee",
+  "mcp_tools": [
+    "model_list",
+    "model_load",
+    "intervention_validate",
+    "job_pause",
+    "model_inspect",
+    "neuron_resolve",
+    "experiment_run",
+    "activation_query",
+    "lens_decode",
+    "explanation_evidence",
+    "experiment_compare",
+    "training_submit",
+    "tuned_lens_decode",
+    "evaluation_run",
+    "analyzer_fit",
+    "alignment_submit",
+    "experiment_sweep",
+    "checkpoint_inspect",
+    "job_status",
+    "job_cancel",
+    "scene_read",
+    "replay_seek",
+    "artifact_export"
+  ],
+  "mcp_vs_sdk": {
+    "target": 5290,
+    "before": 0.05265609547495842,
+    "after": 0.05265609547495842,
+    "delta": 0.0,
+    "total_variation": 0.0,
+    "first_divergence": null,
+    "position": 9
+  },
+  "checkpoint": "ck-07853f930d644f319750d8d3397b0ba6",
+  "resume_sha256": "b1622de30f009aa458810166eb15c66683af6435d67e126e8732bdd4fb8086a3",
+  "checkpoint_run": "585c81531653487ea442900d5654b169",
+  "checkpoint_vs_baseline": {
+    "target": 5290,
+    "before": 0.05265609547495842,
+    "after": 0.04771469160914421,
+    "delta": -0.004941403865814209,
+    "total_variation": 0.025055021047592163,
+    "first_divergence": 10,
+    "position": 9
+  },
+  "research": {
+    "study": "0cc9ddf20b36466480aa5b3237edf9da",
+    "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "spec": {
+      "model": "tiny",
+      "address": "L2N1135",
+      "prompts": [
+        "群山相连",
+        "河水流入海洋"
+      ],
+      "holdout": [
+        "远处是一片平原",
+        "冬天河面结冰"
+      ],
+      "target": 5290,
+      "doses": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "seed": 17,
+      "max_forwards": 400
+    },
+    "address": {
+      "address": "L2N1135",
+      "snapshot_id": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "layer": 2,
+      "channel": 1135,
+      "flat_channel": 1135,
+      "expert": null,
+      "module_path": "transformer.h.2.mlp.c_proj",
+      "tensor_stage": "post_gelu",
+      "adapter": "eager-native-v1",
+      "index_base": 0
+    },
+    "control": 852,
+    "stats": [
+      {
+        "split": "discovery",
+        "dose": -1.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": -4.062610969413072e-06,
+        "bootstrap95": [
+          -6.715650670230389e-06,
+          -1.409571268595755e-06
+        ]
+      },
+      {
+        "split": "discovery",
+        "dose": 0.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "split": "discovery",
+        "dose": 1.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": 4.03175363317132e-06,
+        "bootstrap95": [
+          1.4221295714378357e-06,
+          6.641377694904804e-06
+        ]
+      },
+      {
+        "split": "holdout",
+        "dose": -1.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": -1.1746960808523e-06,
+        "bootstrap95": [
+          -1.396081643179059e-06,
+          -9.533105185255408e-07
+        ]
+      },
+      {
+        "split": "holdout",
+        "dose": 0.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "split": "holdout",
+        "dose": 1.0,
+        "n": 2,
+        "unit": "prompt",
+        "mean_delta": 1.1845877452287823e-06,
+        "bootstrap95": [
+          9.725408744998276e-07,
+          1.396634615957737e-06
+        ]
+      }
+    ],
+    "provenance": "target-token logit gradient × activation; probability changes from paired real forwards",
+    "rows": 32,
+    "file": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\studies\\0cc9ddf20b36466480aa5b3237edf9da\\evidence.parquet"
+  }
+}

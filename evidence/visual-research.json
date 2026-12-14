@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "parent": "d3dc349ee7d844c599bd4a1c5ef82b8b",
+  "child": "bbc94f8c71a44714b3e79a914f01fbd2",
+  "test_state": "temporary",
+  "paired_delta": -2.0334508419036865,
+  "prefix_at_position": [
+    1,
+    310
+  ],
+  "divergence": 2,
+  "parent_last_token": 3,
+  "missing_sample": null,
+  "sparse_layer_checked": true,
+  "same_z_reference": true,
+  "study_prompts": 3,
+  "study_rows": 24,
+  "checked_target_and_control_means": 12
+}

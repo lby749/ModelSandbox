@@ -1,0 +1,36 @@
+{
+  "model": "tiny",
+  "tokens": 7,
+  "layers": 4,
+  "legacy_bytes": 518870,
+  "tensors_compared": 21,
+  "fp32": {
+    "bytes": 349885,
+    "max_abs": 0.0,
+    "rmse": 0.0,
+    "exact_vocab": true
+  },
+  "fp16": {
+    "bytes": 277722,
+    "max_abs": 0.0009055137634277344,
+    "rmse": 9.186076940640025e-05,
+    "exact_vocab": true
+  },
+  "int8": {
+    "bytes": 229832,
+    "max_abs": 0.015849754214286804,
+    "rmse": 0.0028579532143904137,
+    "exact_vocab": true
+  },
+  "fp4": {
+    "bytes": 204908,
+    "max_abs": 0.5512936115264893,
+    "rmse": 0.0528326918525018,
+    "exact_vocab": true
+  },
+  "compact_fp4": {
+    "bytes": 87384,
+    "channels_per_layer": 520,
+    "max_abs": 0.24814260005950928
+  }
+}

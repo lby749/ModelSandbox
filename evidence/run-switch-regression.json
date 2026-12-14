@@ -1,0 +1,43 @@
+{
+  "page_errors": [],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/frame?position=6&layer=1",
+      "position": "6",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=6&compact=true&layers=1&standardized=false",
+      "position": "6",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/candidates?position=6",
+      "position": "6",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/neuron?position=6&address=L1E0N0",
+      "position": "6",
+      "status": 200
+    }
+  ],
+  "before_switch": {
+    "history": "b42ae5",
+    "replay": "Token 回放\n11 / 11",
+    "selected_token": "程"
+  },
+  "after_switch": {
+    "history": "c5f2a0",
+    "replay": "Token 回放\n7 / 7",
+    "selected_token": ".",
+    "alerts": []
+  },
+  "granite_requests_valid": true,
+  "granite_request_kinds": [
+    "candidates",
+    "colors",
+    "frame",
+    "neuron"
+  ]
+}

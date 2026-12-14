@@ -1,0 +1,220 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 564
+  },
+  "original_colors": {},
+  "page_errors": [],
+  "structure": {
+    "heading": "Qwen3.5 · 4B",
+    "overlay": "结构预览 · 32 层\n灰色网格表示层结构，当前未显示激活。",
+    "canvas": 1,
+    "readout": "神经元\n预测\n训练\n研究",
+    "spacing": "2.6",
+    "legend": "微调\n激活\n消融\n连线\n查看\n标签",
+    "recent": 0
+  },
+  "exception": "Traceback (most recent call last):\n  File \"<stdin>\", line 10, in <module>\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 11021, in click\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.click(\n        ^^^^^^^^^^^^^^^^^^^^^\n    ...<11 lines>...\n        )\n        ^\n    )\n    ^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 111, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_locator.py\", line 174, in click\n    return await self._frame._click(self._selector, strict=True, **params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 598, in _click\n    await self._channel.send(\"click\", self._timeout, locals_to_params(locals()))\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 78, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    )\n    ^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 636, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Locator.click: Timeout 20000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"打开最近记录\")\n\n",
+  "colors_restored": {},
+  "scene_restored": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 565
+  },
+  "tiny_preview": "结构预览 · 4 层\n灰色网格表示层结构，当前未显示激活。",
+  "recent": {
+    "heading": "自建 GPT‑2 · 中文 · 9da92fe",
+    "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3906\nL0N581\n1.3337\nL3N491\n1.2820\nL1N437\n1.2605\nL2N558\n1.2576"
+  },
+  "back": {
+    "overlay": "结构预览 · 4 层\n灰色网格表示层结构，当前未显示激活。"
+  },
+  "forward": {
+    "heading": "自建 GPT‑2 · 中文 · 9da92fe"
+  },
+  "collapsed": {
+    "left": 1,
+    "right": 1
+  },
+  "palette_preview": {
+    "input": "#123456",
+    "css": "#123456"
+  },
+  "palette_cancel_css": "#a9c9bc",
+  "palette_saved": {
+    "background": "#10151c",
+    "panel": "#19212a",
+    "text": "#f4f4f5",
+    "accent": "#123456",
+    "canvas": "#141b22",
+    "grid": "#35424f",
+    "structure": "#606369",
+    "low": "#629acb",
+    "zero": "#757b86",
+    "high": "#dd995c",
+    "missing": "#4c4656",
+    "training": "#baa2dc",
+    "activation": "#e5ca79",
+    "ablation": "#eee9de",
+    "connection": "#d990b5",
+    "view": "#b3b9c1",
+    "tag": "#c7af92"
+  },
+  "palette_reloaded_css": "#123456",
+  "activation_before": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3906\nL0N581\n1.3337\nL3N491\n1.2820\nL1N437\n1.2605\nL2N558\n1.2576",
+  "run_before": {
+    "run": "9da92fe39e1d41008a9d38b9e3fd27b7",
+    "address": "L0N0",
+    "position": 2,
+    "ranges": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "camera": null,
+    "focus": null,
+    "layout": null,
+    "revision": 569
+  },
+  "second_exception": "Traceback (most recent call last):\n  File \"<stdin>\", line 15, in <module>\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 13173, in select_option\n    self._sync(\n    ~~~~~~~~~~^\n        self._impl_obj.select_option(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<7 lines>...\n        )\n        ^\n    )\n    ^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 111, in _sync\n    return task.result()\n           ~~~~~~~~~~~^^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_locator.py\", line 652, in select_option\n    return await self._frame.select_option(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    )\n    ^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 819, in select_option\n    return await self._channel.send(\"selectOption\", self._timeout, params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 78, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    )\n    ^\n  File \"D:\\mamda\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 636, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.TimeoutError: Locator.select_option: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_label(\"干预算子\")\n\n",
+  "colors_restored_2": {},
+  "scene_restored_2": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 568
+  },
+  "activation_after": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.98663\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 9da92fe\n→\nc327d17\n父运行通道值\n-0.013369\n本次通道值\n0.98663\n通道差值\n1.0000\n\n下一词 #4998 父运行概率最高的下一词\n\n原始概率变化\n-0.083896 个百分点\n总变差距离 TV\n0.0048766\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3913\nL0N581\n1.3337\nL3N491\n1.2835\nL2N558\n1.260",
+  "branch_scene": {
+    "run": "c327d17bbb4a4216a5fde332017180c1",
+    "address": "L0N0",
+    "position": 2,
+    "ranges": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "camera": null,
+    "focus": null,
+    "layout": "horizontal-stack",
+    "revision": 570
+  },
+  "activation_undo": {
+    "scene": {
+      "run": "9da92fe39e1d41008a9d38b9e3fd27b7",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": "horizontal-stack",
+      "revision": 571
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支"
+  },
+  "activation_redo": {
+    "scene": {
+      "run": "c327d17bbb4a4216a5fde332017180c1",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": "horizontal-stack",
+      "revision": 572
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.98663\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 9da92fe\n→\nc327d17\n父运行通道值\n-0.013369\n本次通道值\n0.98663\n通道差值\n1.0000\n\n下一词 #4998 父运行概率最高的下一词\n\n"
+  },
+  "label_added": [
+    {
+      "address": "L0N0",
+      "tag": "QA 临时撤销测试",
+      "level": "假设",
+      "note": "验证撤销重做",
+      "run": "c327d17bbb4a4216a5fde332017180c1",
+      "position": 2
+    }
+  ],
+  "label_undo": [],
+  "label_redo": [
+    {
+      "address": "L0N0",
+      "tag": "QA 临时撤销测试",
+      "level": "假设",
+      "note": "验证撤销重做",
+      "run": "c327d17bbb4a4216a5fde332017180c1",
+      "position": 2
+    }
+  ],
+  "label_cleanup": {
+    "run": "c327d17bbb4a4216a5fde332017180c1",
+    "address": "L0N0",
+    "tag": "QA 临时撤销测试",
+    "labels": []
+  },
+  "scene_restored_3": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 573
+  }
+}

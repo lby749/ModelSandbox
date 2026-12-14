@@ -1,0 +1,145 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 573
+  },
+  "page_errors": [],
+  "chain": {
+    "a": "9da92fe39e1d41008a9d38b9e3fd27b7",
+    "b": "de2d81e971cd4a798bfe445942dfd643",
+    "c": "ba012e8549f847e0be6b68c8f8a4a964"
+  },
+  "opened_c": {
+    "scene": {
+      "run": "ba012e8549f847e0be6b68c8f8a4a964",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 574
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n1.9866\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 de2d81e\n→\nba012e8\n父运行通道值\n0.98663\n本次通道值\n1.9866\n通道差值\n1.0000\n\n下一词 #4998 父运行概率最高",
+    "undo_disabled": false,
+    "redo_disabled": true
+  },
+  "undo_1": {
+    "scene": {
+      "run": "de2d81e971cd4a798bfe445942dfd643",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 575
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.98663\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 9da92fe\n→\nde2d81e\n父运行通道值\n-0.013369\n本次通道值\n0.98663\n通道差值\n1.0000\n\n下一词 #4998 父运行",
+    "undo_disabled": false,
+    "redo_disabled": false
+  },
+  "undo_2": {
+    "scene": {
+      "run": "9da92fe39e1d41008a9d38b9e3fd27b7",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 576
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残",
+    "undo_disabled": true,
+    "redo_disabled": false
+  },
+  "redo_1": {
+    "scene": {
+      "run": "de2d81e971cd4a798bfe445942dfd643",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": "horizontal-stack",
+      "revision": 577
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.98663\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 9da92fe\n→\nde2d81e\n父运行通道值\n-0.013369\n本次通道值\n0.98663\n通道差值\n1.0000\n\n下一词 #4998 父运行",
+    "undo_disabled": false,
+    "redo_disabled": false
+  },
+  "redo_2": {
+    "scene": {
+      "run": "ba012e8549f847e0be6b68c8f8a4a964",
+      "address": "L0N0",
+      "position": 2,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": "horizontal-stack",
+      "revision": 578
+    },
+    "text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n1.9866\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 de2d81e\n→\nba012e8\n父运行通道值\n0.98663\n本次通道值\n1.9866\n通道差值\n1.0000\n\n下一词 #4998 父运行概率最高",
+    "undo_disabled": false,
+    "redo_disabled": true
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 579
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "model": "tiny",
+  "layers": 4,
+  "tokens": 9,
+  "positions_checked": 36,
+  "global_limit": 4,
+  "light_budget_kib": 128,
+  "full_bytes": 450808,
+  "compact_bytes": 91224,
+  "minimal_bytes": 5972,
+  "ranked": [
+    {
+      "address": "L0N740",
+      "layer": 0,
+      "channel": 740,
+      "position": 0,
+      "score": 0.3296303451061249,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L0N255",
+      "layer": 0,
+      "channel": 255,
+      "position": 0,
+      "score": 0.3275558650493622,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L3N261",
+      "layer": 3,
+      "channel": 261,
+      "position": 0,
+      "score": 0.2899410128593445,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L0N692",
+      "layer": 0,
+      "channel": 692,
+      "position": 0,
+      "score": 0.266745001077652,
+      "routed_weight": 1.0,
+      "pinned": false
+    }
+  ]
+}

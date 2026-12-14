@@ -1,0 +1,320 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 581
+  },
+  "original_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "page_errors": [],
+  "compact_precision_options": [
+    {
+      "value": "fp4",
+      "text": "FP4 · E2M1 分块 4 位"
+    },
+    {
+      "value": "int8",
+      "text": "INT8 · 逐行量化"
+    },
+    {
+      "value": "fp16",
+      "text": "FP16 · 逐行缩放"
+    },
+    {
+      "value": "fp32",
+      "text": "FP32 · 保留原始读数"
+    }
+  ],
+  "full_precision_options": [
+    {
+      "value": "fp4",
+      "text": "FP4 · E2M1 分块 4 位"
+    },
+    {
+      "value": "fp32",
+      "text": "FP32 · 保留原始读数"
+    }
+  ],
+  "saved": {
+    "profile": "full",
+    "precision": "fp4",
+    "budget_kib": 128
+  },
+  "run": "5e56f0b122ea42d18eb25bd7c0105735",
+  "overlay": "全栈\n运行记录 5e56f0b · 输入「山河」\n完整 FP4 · 记录 126.4 KiB\n横放层栈 · 4 层 × 1,152 个通道",
+  "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.0000\n量化读数 · 本行绝对误差上界 0.092433Token 2 · 河\n逐 Token 激活\n4 / 4 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3906\nL0N581\n1.3337\nL3N491\n1.2820\nL1N437\n1.2605\nL2N558\n1.2576",
+  "record": {
+    "version": 3,
+    "run": "5e56f0b122ea42d18eb25bd7c0105735",
+    "model": {
+      "key": "tiny",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "files": {
+        "model.safetensors": "fc7f190666cbdd3540a31c6b9ca873aa4cb4613a64b12d5d51901236d524d47a",
+        "config.json": "407f1efd78b1b9333e98d5a92fce86c1287a0ade1c6c88f9cb5df79e73fcea40",
+        "tokenizer.json": "cddafc24a9cd9592527164969e097f6b9357d65a74a9d44a1e1acadf19152924"
+      },
+      "family": "gpt2",
+      "layers": 4,
+      "width": 1152,
+      "experts": 1,
+      "expert_width": null,
+      "vocab": 8192,
+      "context": 512,
+      "path": "D:\\Desktop\\New folder (9)\\output\\strict_budget_1m\\model",
+      "stage": "post_gelu",
+      "adapter": "eager-native-v1",
+      "dtype": "float32",
+      "quantization": null,
+      "read_only": false
+    },
+    "spec": {
+      "model": "tiny",
+      "backend": "auto",
+      "prompt": "山河",
+      "input_ids": null,
+      "input_prompt_length": null,
+      "chat_source": null,
+      "rules": [],
+      "connections": [],
+      "parent": null,
+      "steps": 1,
+      "seed": 42,
+      "temperature": 1,
+      "top_k": 40,
+      "top_p": 1,
+      "capture": {
+        "profile": "full",
+        "precision": "fp4",
+        "budget_kib": 128,
+        "layers": null,
+        "channels": null,
+        "positions": null,
+        "every": 1,
+        "statistics_only": false,
+        "max_mib": 256
+      },
+      "target": null,
+      "max_seconds": 1800
+    },
+    "device": "cpu",
+    "backend": "transformers/eager; full-prefix recompute",
+    "layers": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ids": [
+      1,
+      2783,
+      4206,
+      3268
+    ],
+    "tokens": [
+      "<bos>",
+      "山",
+      "河",
+      "我"
+    ],
+    "prompt_length": 3,
+    "generated_text": "我",
+    "scale": 2.653012752532959,
+    "resolved_connections": [],
+    "resolved_rules": [],
+    "lens_execution": "bounded summaries; Qwen2 FP32 batched head; other families retain native one-position head",
+    "seconds": 1.2512516000133473,
+    "events": 16,
+    "estimated_bytes": 176768,
+    "fp32_tensor_estimate": 339968,
+    "full_storage": {
+      "profile": "full",
+      "precision": "fp4",
+      "version": 1,
+      "probabilities": "lossless FP32, full vocabulary",
+      "routing": "lossless",
+      "codec": "bitshuffle+zstd, adaptive dictionaries and chunk deduplication",
+      "quantization": "block32 E2M1 with FP32 peaks"
+    },
+    "positions_per_second_including_capture": 3.1967991089540515,
+    "stored_bytes": 129472
+  },
+  "prediction": "神经元\n预测\n训练\n研究\n\n输入位置 2 → 预测位置 3\n\nL0 解码估计 · Logit Lens\n的 #4998\n8.876%\n流 #4275\n4.735%\n。 #739\n3.771%\n是 #3683\n3.593%\n， #8105\n3.553%\n␣ #294\n1.711%\n、 #738\n1.360%\n和 #2067\n1.100%\n其余词表（Top 8 以外） 71.302%\n最终原始分布\n的 #4998\n6.494%\n流 #4275\n6.129%\n。 #739\n3.371%\n， #8105\n2.593%\n是 #3683\n1.750%\n水 #4145\n1.579%\n边 #7028\n1.294%\n上 #984\n1.291%\n其余词表（Top 8 以外） 75.499%\n采样分布\n的 #4998\n17.917%\n流 #4275\n16.910%\n。 #739\n9.300%\n， #8105\n7.153%\n是 #3683\n4.829%\n水 #4145\n4.356%\n边 #7028\n3.571%\n上 #984\n3.561%\n其余词表（Top 8 以外） 32.402%",
+  "frame": {
+    "position": 2,
+    "layer": 0,
+    "lens": {
+      "top": [
+        {
+          "id": 4998,
+          "text": "的",
+          "p": 0.088760606944561
+        },
+        {
+          "id": 4275,
+          "text": "流",
+          "p": 0.047346118837594986
+        },
+        {
+          "id": 739,
+          "text": "。",
+          "p": 0.03770599141716957
+        },
+        {
+          "id": 3683,
+          "text": "是",
+          "p": 0.03593010455369949
+        },
+        {
+          "id": 8105,
+          "text": "，",
+          "p": 0.035530950874090195
+        },
+        {
+          "id": 294,
+          "text": " ",
+          "p": 0.01710851676762104
+        },
+        {
+          "id": 738,
+          "text": "、",
+          "p": 0.013595675118267536
+        },
+        {
+          "id": 2067,
+          "text": "和",
+          "p": 0.011002236977219582
+        }
+      ],
+      "other": 0.7130197882652283,
+      "entropy": 5.957742214202881
+    },
+    "final": {
+      "top": [
+        {
+          "id": 4998,
+          "text": "的",
+          "p": 0.06494077295064926
+        },
+        {
+          "id": 4275,
+          "text": "流",
+          "p": 0.0612894743680954
+        },
+        {
+          "id": 739,
+          "text": "。",
+          "p": 0.033708807080984116
+        },
+        {
+          "id": 8105,
+          "text": "，",
+          "p": 0.025925202295184135
+        },
+        {
+          "id": 3683,
+          "text": "是",
+          "p": 0.017501845955848694
+        },
+        {
+          "id": 4145,
+          "text": "水",
+          "p": 0.015789862722158432
+        },
+        {
+          "id": 7028,
+          "text": "边",
+          "p": 0.012943794019520283
+        },
+        {
+          "id": 984,
+          "text": "上",
+          "p": 0.012907404452562332
+        }
+      ],
+      "other": 0.7549928426742554,
+      "entropy": 6.495563507080078
+    },
+    "sampling": {
+      "top": [
+        {
+          "id": 4998,
+          "text": "的",
+          "p": 0.17917393147945404
+        },
+        {
+          "id": 4275,
+          "text": "流",
+          "p": 0.1690998673439026
+        },
+        {
+          "id": 739,
+          "text": "。",
+          "p": 0.09300381690263748
+        },
+        {
+          "id": 8105,
+          "text": "，",
+          "p": 0.07152856886386871
+        },
+        {
+          "id": 3683,
+          "text": "是",
+          "p": 0.04828822240233421
+        },
+        {
+          "id": 4145,
+          "text": "水",
+          "p": 0.043564796447753906
+        },
+        {
+          "id": 7028,
+          "text": "边",
+          "p": 0.03571239486336708
+        },
+        {
+          "id": 984,
+          "text": "上",
+          "p": 0.035611994564533234
+        }
+      ],
+      "other": 0.32401639223098755,
+      "entropy": 2.962617874145508
+    }
+  },
+  "restored_capture": {
+    "profile": "compact",
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 583
+  }
+}

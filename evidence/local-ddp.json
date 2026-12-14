@@ -1,0 +1,55 @@
+{
+  "checkpoint": "ck-c534a6d458b94c79b7d82e229edd3ef5",
+  "source_snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+  "spec": {
+    "model": "tiny",
+    "texts": [
+      "河流流过山谷",
+      "阳光落在湖面",
+      "冬天河面结冰",
+      "树木在春天发芽"
+    ],
+    "steps": 3,
+    "lr": 0.001
+  },
+  "backend": "torch.distributed.FileStore + local shared gradient all-reduce",
+  "gloo_error": "makeDeviceForHostname(): unsupported gloo device",
+  "device": "cpu",
+  "pids": [
+    58196,
+    61380
+  ],
+  "world_size": 2,
+  "rank_hashes": [
+    "3a4b5d9b9613879d59fb5ed66311e7c853374f6b72a8bef70284809f48afb687",
+    "3a4b5d9b9613879d59fb5ed66311e7c853374f6b72a8bef70284809f48afb687"
+  ],
+  "initial_hash": "6a43c6125da6737e8aaf681630b7ed056de9cafea29a410e755d4ae4a04e157f",
+  "single_process_max_parameter_error": 0.0,
+  "resumable": false,
+  "metrics": [
+    {
+      "step": 1,
+      "rank_losses": [
+        6.742651462554932,
+        5.974337100982666
+      ]
+    },
+    {
+      "step": 2,
+      "rank_losses": [
+        6.837525844573975,
+        6.130812168121338
+      ]
+    },
+    {
+      "step": 3,
+      "rank_losses": [
+        6.649290561676025,
+        5.865653991699219
+      ]
+    }
+  ],
+  "cuda_devices": 1,
+  "nccl_available": false
+}

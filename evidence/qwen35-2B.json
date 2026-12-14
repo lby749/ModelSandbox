@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "model": {
+    "key": "qwen35-2B",
+    "snapshot": "e404ccd2cf4f78d3fda9f39f4adaca14a06256a6efc7d80225e45820a27fb7e6",
+    "files": {
+      "model.safetensors-00001-of-00001.safetensors": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1",
+      "config.json": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+      "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "model.safetensors.index.json": "aca8afed9da75b0f050b408d270766fd77627f1af401e240f61c3b47d0db02f9"
+    },
+    "family": "qwen3_5",
+    "layers": 24,
+    "width": 6144,
+    "vocab": 248320,
+    "context": 262144,
+    "path": "E:\\gpa_assets\\Qwen3.5-2B",
+    "stage": "swiglu_product",
+    "adapter": "eager-native-v1",
+    "dtype": "bfloat16",
+    "quantization": null,
+    "read_only": true
+  },
+  "device": "cpu",
+  "token_ids": [
+    128007
+  ],
+  "errors": {
+    "observer": 0.0,
+    "native": 0.0,
+    "lens": 0.0,
+    "linear_projection": 0.00091552734375,
+    "after_cleanup": 0.0
+  },
+  "layer": 12,
+  "channel": 5566,
+  "logit_effect_max": 0.328125,
+  "projection_bound_max": 0.0072632296942174435,
+  "seconds": 514.1014298000082,
+  "torch": "2.9.1+cu128",
+  "transformers": "5.22.1",
+  "host": "Windows-11-10.0.26300-SP0"
+}

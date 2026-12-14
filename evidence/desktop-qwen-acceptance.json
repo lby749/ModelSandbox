@@ -1,0 +1,38 @@
+{
+  "post_experiments": [],
+  "page_errors": [],
+  "structure": {
+    "model": "qwen35-4B",
+    "heading": "Qwen3.5 · 4B",
+    "overlay": "结构预览 · 32 层\n灰色网格表示层结构，当前未显示激活。",
+    "right": "神经元\n预测\n训练\n研究",
+    "recent_count": 1,
+    "spacing": "2.6"
+  },
+  "record": {
+    "heading": "Qwen3.5 · 4B · 0cf3191",
+    "overlay": "全栈\n运行记录 0cf3191 · 输入「Hello.」\n横放层栈 · 32 层 × 9,216 个通道\n本次记录 L0 · 灰色网格为未采集层\n总览显示分块均值 · 点击展开真实通道",
+    "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\nmodel.layers.0.mlp.down_proj · swiglu_product\n当前激活\n0.0096436\nToken 1 · .\n逐 Token 激活\n2 / 2 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL0N38\n-0.26563\nL0N104\n-0.25195\nL0N1204\n0.22949\nL0N112\n0.20020\nL0N361\n-0.17969",
+    "scene": {
+      "run": "0cf3191f58c64532ab28bbd1fcc98cbb",
+      "address": "L0N0",
+      "position": 1,
+      "ranges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 1
+    }
+  },
+  "final": {
+    "heading": "Qwen3.5 · 4B",
+    "overlay": "结构预览 · 32 层\n灰色网格表示层结构，当前未显示激活。",
+    "right": "神经元\n预测\n训练\n研究"
+  }
+}

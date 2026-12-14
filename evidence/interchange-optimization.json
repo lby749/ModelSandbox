@@ -1,0 +1,89 @@
+{
+  "exact_value_and_gradient": [
+    {
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "positions": 0
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "positions": 1
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "positions": 8
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cpu",
+      "positions": 129
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "positions": 0
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "positions": 1
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "positions": 8
+    },
+    {
+      "dtype": "torch.float32",
+      "device": "cuda",
+      "positions": 129
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cpu",
+      "positions": 0
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cpu",
+      "positions": 1
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cpu",
+      "positions": 8
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cpu",
+      "positions": 129
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cuda",
+      "positions": 0
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cuda",
+      "positions": 1
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cuda",
+      "positions": 8
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "device": "cuda",
+      "positions": 129
+    }
+  ],
+  "seconds_per_1000_calls": {
+    "module_per_step": 0.03780019999248907,
+    "integrated_kernel": 0.009958100010408089
+  },
+  "speedup": 3.795924920715874
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "legacy_label_null_roundtrip": true,
+  "stale_label_undo_rejected": true,
+  "config_layer_counts": {
+    "tiny": 4,
+    "qwen35-4B": 32,
+    "granite-moe": 24,
+    "gemma3-4b": 34
+  },
+  "preview_jobs": 0,
+  "preview_runtime_loaded": false,
+  "palette_survived_restart": true,
+  "partial_layers": [
+    0
+  ],
+  "full_layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "matching_L0_activation": -0.05537617579102516
+}

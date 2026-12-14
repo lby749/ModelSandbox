@@ -1,0 +1,279 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 552
+  },
+  "page_errors": [],
+  "stages": {
+    "before": {
+      "model": "granite-moe",
+      "heading": "Granite 3.1 · 1B MoE · f8e21c9",
+      "overlay": [
+        "L1 / 24 层横放层栈 · 24 层 × 32 个专家 × 512 个通道本次记录 L1 · 其余层显示轮廓"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+        "address": "L1E30N217",
+        "position": 6,
+        "ranges": [
+          [
+            1,
+            15577,
+            15577
+          ]
+        ],
+        "camera": null,
+        "focus": 1,
+        "layout": "horizontal-stack",
+        "revision": 552
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "本地工作区",
+      "empty": [],
+      "readout": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E30 · 已执行\n\nL1E30N217\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[30] · swiglu_product\n当前激活\n11.250\nToken 6 · .\n逐 Token 激活\n2 / 7 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 "
+    },
+    "tiny": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": [
+        "全栈横放层栈 · 4 层 × 1,152 个通道"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 553
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "已打开 自建 GPT‑2 · 中文 的最近记录",
+      "empty": [],
+      "readout": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3905\nL0N581\n1.3337\nL3N491"
+    },
+    "unrun": {
+      "model": "ck-1074702e9f584d8f8eaf4c0e88c12dc0",
+      "heading": "ck-1074702e9f584d8f8eaf4c0e88c12dc0",
+      "overlay": [],
+      "canvas_count": 0,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 553
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "ck-1074702e9f584d8f8eaf4c0e88c12dc0 尚无运行记录",
+      "empty": [
+        "ck-1074702e9f584d8f8eaf4c0e88c12dc0此模型尚无可显示的运行记录。运行当前提示并显示 3D"
+      ],
+      "readout": "神经元\n预测\n训练\n研究"
+    },
+    "wide_refresh": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": [
+        "全栈横放层栈 · 4 层 × 1,152 个通道"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 554
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "已刷新 · 05:44:05",
+      "empty": [],
+      "readout": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3905\nL0N581\n1.3337\nL3N491"
+    },
+    "wide_f5": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": [
+        "全栈横放层栈 · 4 层 × 1,152 个通道"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 554
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "已刷新 · 05:44:07",
+      "empty": [],
+      "readout": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n逐 Token 激活\n3 / 3 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3905\nL0N581\n1.3337\nL3N491"
+    },
+    "narrow_refresh": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": [
+        "全栈横放层栈 · 4 层 × 1,152 个通道"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 554
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "已刷新 · 05:44:09",
+      "empty": [],
+      "readout": "返回画布 ×神经元预测训练研究按 Token 查看激活<bos>山河回放范围与步进循环起点循环终点上一层下一层L0N0☆transformer.h.0.mlp.c_proj · post_gelu当前激活-0.013369Token 2 · 河逐 Token 激活 3 / 3 有值横轴为 Token 位置 · 水平虚线为零 · 点击跳转观察证据导出此位置的证据 JSON ↓选中通道干预置零加性调整缩放固定值钳制tk/core.py · 投影输入范数src/steer.py · 层输出残差范数创建干预分支 ↗候选通道 按 |激活|L2N11421.3905L0N5811.3337L3N4911."
+    },
+    "narrow_f5": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": [
+        "全栈横放层栈 · 4 层 × 1,152 个通道"
+      ],
+      "canvas_count": 1,
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 554
+      },
+      "draft": "草稿验收：江河山川",
+      "steps": "3",
+      "status": "已刷新 · 05:44:11",
+      "empty": [],
+      "readout": "返回画布 ×神经元预测训练研究按 Token 查看激活<bos>山河回放范围与步进循环起点循环终点上一层下一层L0N0☆transformer.h.0.mlp.c_proj · post_gelu当前激活-0.013369Token 2 · 河逐 Token 激活 3 / 3 有值横轴为 Token 位置 · 水平虚线为零 · 点击跳转观察证据导出此位置的证据 JSON ↓选中通道干预置零加性调整缩放固定值钳制tk/core.py · 投影输入范数src/steer.py · 层输出残差范数创建干预分支 ↗候选通道 按 |激活|L2N11421.3905L0N5811.3337L3N4911."
+    },
+    "rapid_last_tiny": {
+      "model": "tiny",
+      "heading": "自建 GPT‑2 · 中文 · 3b84141",
+      "overlay": "全栈\n横放层栈 · 4 层 × 1,152 个通道",
+      "scene": {
+        "run": "3b841417668641608ca760f6dd88eb9e",
+        "address": "L0N0",
+        "position": 2,
+        "ranges": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "camera": null,
+        "focus": null,
+        "layout": null,
+        "revision": 557
+      },
+      "status": "已打开 自建 GPT‑2 · 中文 的最近记录"
+    }
+  },
+  "unrun_model": "ck-1074702e9f584d8f8eaf4c0e88c12dc0",
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 556
+  },
+  "rapid_restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 558
+  }
+}

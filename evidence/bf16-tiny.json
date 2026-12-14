@@ -1,0 +1,20 @@
+{
+  "model": "tiny",
+  "tokens": 7,
+  "layers": 4,
+  "full_fp32_bytes": 349877,
+  "full": {
+    "bytes": 244833,
+    "finite_values": 91392,
+    "rounded_values": 91388,
+    "max_abs": 0.015328407287597656,
+    "channels_per_layer": 1152
+  },
+  "compact": {
+    "bytes": 79888,
+    "finite_values": 21840,
+    "rounded_values": 21840,
+    "max_abs": 0.005155086517333984,
+    "channels_per_layer": 390
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "backend": "llmcompressor.oneshot",
+  "version": "0.15.0",
+  "torch": "2.10.0+cpu",
+  "transformers": "5.21.0",
+  "recipe": "W8A16",
+  "targets": [
+    "lm_head"
+  ],
+  "snapshot": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\compressed-models\\852aba5673904f05a0961c3f0e9a2335\\snapshot",
+  "weight_sha256": {
+    "model.safetensors": "d64d0b5cbd7c9687723d7092292ff6366612314104dadb2b7ec647e99b1324a4"
+  },
+  "original_bytes": 40205240,
+  "compressed_bytes": 33979480,
+  "prompt_total_variation": [
+    0.02187914401292801,
+    0.01968531124293804
+  ]
+}

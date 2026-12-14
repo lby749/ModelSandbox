@@ -1,0 +1,51 @@
+{
+  "run": "0cf3191f58c64532ab28bbd1fcc98cbb",
+  "model": "qwen35-4B",
+  "input": "Hello.",
+  "tokens": 2,
+  "steps": 0,
+  "recorded_layers": [
+    0
+  ],
+  "recorded_bytes": 2195456,
+  "stored_files_bytes": 1450802,
+  "source": "existing desktop rollout manifest; projected uncompressed native float32 capture budget",
+  "estimates": [
+    {
+      "tokens": 2,
+      "layers": 1,
+      "bytes": 2195456,
+      "MiB": 2.09375
+    },
+    {
+      "tokens": 2,
+      "layers": 32,
+      "bytes": 8671232,
+      "MiB": 8.26953125
+    },
+    {
+      "tokens": 64,
+      "layers": 1,
+      "bytes": 70254592,
+      "MiB": 67.0
+    },
+    {
+      "tokens": 64,
+      "layers": 32,
+      "bytes": 277479424,
+      "MiB": 264.625
+    },
+    {
+      "tokens": 512,
+      "layers": 1,
+      "bytes": 562036736,
+      "MiB": 536.0
+    },
+    {
+      "tokens": 512,
+      "layers": 32,
+      "bytes": 2219835392,
+      "MiB": 2117.0
+    }
+  ]
+}

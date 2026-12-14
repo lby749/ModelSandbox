@@ -1,0 +1,292 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 585
+  },
+  "original_capture": {
+    "profile": "compact",
+    "top_channels": 8,
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "page_errors": [],
+  "minimal_description": "采集设置\n×\n记录内容\n轻量 · 按输出贡献排名\n极简 · 全模型关键通道峰值\n完整 · 全通道、残差与全词表\n激活存储精度\nFP4 · E2M1 分块 4 位\nINT8 · 缩放量化\nFP16 · 缩放半精度\nBF16 · 原生 bfloat16\nFP32 · 保留原始读数\n全模型保留通道数\n1 个\n2 个\n4 个\n8 个\n16 个\n32 个\n64 个\n\n跨层比较各通道的最大投影贡献，保留峰值位置的干预前后读数。指定通道和干预端点优先占用名额。极简记录省略词表概率和逐步事件。\n\n贡献分数 = |干预后激活| × 输出投影列的 L2 范数；专家通道再乘本 Token 的路由权重。设置用于后续运行和补采，模型推理继续使用模型自身的精度。保存采集设置",
+  "minimal_saved": {
+    "profile": "minimal",
+    "top_channels": 4,
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "minimal_run": "8c9075f26a3f463e93ab9da63b5eea20",
+  "minimal_format": {
+    "profile": "minimal",
+    "precision": "int8",
+    "selection": "projection_contribution_v1",
+    "score_definition": "abs(post * route_weight) * L2(effective output projection column)",
+    "selection_scope": "global distinct addresses; peak observations",
+    "top_channels": 4,
+    "required_channels": 0,
+    "ranking": [
+      {
+        "address": "L0N740",
+        "layer": 0,
+        "channel": 740,
+        "position": 0,
+        "score": 0.3296303451061249,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L0N255",
+        "layer": 0,
+        "channel": 255,
+        "position": 0,
+        "score": 0.3275558650493622,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L3N261",
+        "layer": 3,
+        "channel": 261,
+        "position": 0,
+        "score": 0.2899410128593445,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L0N692",
+        "layer": 0,
+        "channel": 692,
+        "position": 0,
+        "score": 0.266745001077652,
+        "routed_weight": 1.0,
+        "pinned": false
+      }
+    ],
+    "unique_channels": 4,
+    "observations": 4,
+    "positions_saved": 1,
+    "budget_kib": 128,
+    "probabilities": "omitted"
+  },
+  "minimal_bytes": 5928,
+  "minimal_initial": {
+    "overlay": "全栈\n运行记录 8c9075f · 输入「山河之间」\n极简 · 全模型 4 个通道 · INT8 · 记录 5.8 KiB\n横放层栈 · 4 层 × 1,152 个通道",
+    "address": "L0N740",
+    "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N740\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n2.6530\n本位置投影贡献 0.32963量化读数 · 本行绝对误差上界 0.010445Token 0 · <bos>\n逐 Token 激活\n1 / 6 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按局部投影贡献\nL0N740\n贡献 0.32963\nL0N255\n贡献 0.32756\nL3N261\n贡献 0.28994\nL0N692\n贡献 0.26675\n全模型关键通道\nL0N740 · Token 0\n贡献 0.32963\nL0N255 · Token 0\n贡献 0.32756\nL3N261 · Token 0\n贡献 0.28994\nL0N692 · Token 0\n贡献 0.26675",
+    "scene": {
+      "run": "8c9075f26a3f463e93ab9da63b5eea20",
+      "address": "L0N740",
+      "position": 0,
+      "ranges": [
+        [
+          0,
+          740,
+          740
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 586
+    }
+  },
+  "ranking_buttons": [
+    "L0N740 · Token 0贡献 0.32963",
+    "L0N255 · Token 0贡献 0.32756",
+    "L3N261 · Token 0贡献 0.28994",
+    "L0N692 · Token 0贡献 0.26675"
+  ],
+  "second_click": {
+    "scene": {
+      "run": "8c9075f26a3f463e93ab9da63b5eea20",
+      "address": "L0N255",
+      "position": 0,
+      "ranges": [
+        [
+          0,
+          255,
+          255
+        ]
+      ],
+      "camera": null,
+      "focus": 0,
+      "layout": "horizontal-stack",
+      "revision": 587
+    },
+    "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N255\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n2.2979\n本位置投影贡献 0.32756量化读数 · 本行绝对误差上界 0.010445Token 0 · <bos>\n逐 Token 激活\n1 / 6 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按局部投影贡献\nL0N740\n贡献 0.32963\nL0N255\n贡献 0.32756\nL3N261\n贡献 0.28994\nL0N692\n贡献 0.26675\n全模型关键通道\nL0N740 · Token 0\n贡献 0.32963\nL0N255 · Token 0\n贡献 0.32756\nL3N261 · Token 0\n贡献 0.28994\nL0N692 · Token 0\n贡献 0.26675"
+  },
+  "outside_peak": {
+    "position": 1,
+    "right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n这次采样跳过了此通道或 Token。补采选中位置\n\nL0N255\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n—\n该通道或位置未采集Token 1 · 山\n逐 Token 激活\n1 / 6 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按局部投影贡献\n全模型关键通道\nL0N740 · Token 0\n贡献 0.32963\nL0N255 · Token 0\n贡献 0.32756\nL3N261 · Token 0\n贡献 0.28994\nL0N692 · Token 0\n贡献 0.26675"
+  },
+  "prediction": "神经元\n预测\n训练\n研究\n\n极简记录只保存关键通道观测。需要预测概率时请选择轻量或完整档。",
+  "compact_description": "采集设置\n×\n记录内容\n轻量 · 按输出贡献排名\n极简 · 全模型关键通道峰值\n完整 · 全通道、残差与全词表\n激活存储精度\nFP4 · E2M1 分块 4 位\nINT8 · 缩放量化\nFP16 · 缩放半精度\nBF16 · 原生 bfloat16\nFP32 · 保留原始读数\n贡献分数 = |干预后激活| × 输出投影列的 L2 范数；专家通道再乘本 Token 的路由权重。\n采样激活预算\n16 KiB\n32 KiB\n64 KiB\n128 KiB\n256 KiB\n512 KiB\n1024 KiB\n\n各层、各位置按贡献从高到低保留，预算分给通道地址、分数和激活。BF16 和 FP16 占用相同的采样位数。索引、路由和概率摘要另占空间。低精度读数有舍入误差，记录保留下一词 Top 8 和指定目标。\n\n设置用于后续运行和补采，模型推理继续使用模型自身的精度。保存采集设置",
+  "compact_run": "22a0b44cfb6a46199d22dc7c4e952240",
+  "compact_format": {
+    "profile": "compact",
+    "precision": "int8",
+    "selection": "projection_contribution_v1",
+    "score_definition": "abs(post * route_weight) * L2(effective output projection column)",
+    "selection_scope": "per layer and captured token",
+    "top_channels": 546,
+    "required_channels": 0,
+    "ranking": [
+      {
+        "address": "L0N740",
+        "layer": 0,
+        "channel": 740,
+        "position": 0,
+        "score": 0.3296303451061249,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L0N255",
+        "layer": 0,
+        "channel": 255,
+        "position": 0,
+        "score": 0.3275558650493622,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L3N261",
+        "layer": 3,
+        "channel": 261,
+        "position": 0,
+        "score": 0.2899410128593445,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L0N692",
+        "layer": 0,
+        "channel": 692,
+        "position": 0,
+        "score": 0.266745001077652,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L2N705",
+        "layer": 2,
+        "channel": 705,
+        "position": 0,
+        "score": 0.25981852412223816,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L1N379",
+        "layer": 1,
+        "channel": 379,
+        "position": 0,
+        "score": 0.23823226988315582,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L3N795",
+        "layer": 3,
+        "channel": 795,
+        "position": 0,
+        "score": 0.23692655563354492,
+        "routed_weight": 1.0,
+        "pinned": false
+      },
+      {
+        "address": "L1N1039",
+        "layer": 1,
+        "channel": 1039,
+        "position": 0,
+        "score": 0.22843025624752045,
+        "routed_weight": 1.0,
+        "pinned": false
+      }
+    ],
+    "unique_channels": null,
+    "observations": 13104,
+    "positions_saved": 6,
+    "budget_kib": 128,
+    "probabilities": "top8+explicit_target"
+  },
+  "compact_right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N740\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n2.6530\n本位置投影贡献 0.32963量化读数 · 本行绝对误差上界 0.010445Token 0 · <bos>\n逐 Token 激活\n4 / 6 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n观察证据\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按局部投影贡献\nL0N740\n贡献 0.32963\nL0N255\n贡献 0.32756\nL3N261\n贡献 0.28994\nL0N692\n贡献 0.26675\nL2N705\n贡献 0.25982\n贡献峰值\nL0N740 · Token 0\n贡献 0.32963\nL0N255 · Token 0\n贡献 0.32756\nL3N261 · Token 0\n贡献 0.28994\nL0N692 · Token 0\n贡献 0.26675\nL2N705 · Token 0\n贡献 0.25982\nL1N379 · Token 0\n贡献 0.23823\nL3N795 · Token 0\n贡献 0.23693\nL1N1039 · Token 0\n贡献 0.22843",
+  "restored_capture": {
+    "profile": "compact",
+    "top_channels": 8,
+    "precision": "int8",
+    "budget_kib": 128
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 590
+  },
+  "compact_candidates_at_0": [
+    {
+      "address": "L0N740",
+      "value": 2.653012752532959,
+      "score": 0.3296303451061249
+    },
+    {
+      "address": "L0N255",
+      "value": 2.2978851795196533,
+      "score": 0.3275558650493622
+    },
+    {
+      "address": "L3N261",
+      "value": 2.1109864711761475,
+      "score": 0.2899410128593445
+    },
+    {
+      "address": "L0N692",
+      "value": 1.859197974205017,
+      "score": 0.266745001077652
+    },
+    {
+      "address": "L2N705",
+      "value": 2.081024408340454,
+      "score": 0.25981852412223816
+    },
+    {
+      "address": "L1N379",
+      "value": 1.72370183467865,
+      "score": 0.23823226988315582
+    },
+    {
+      "address": "L3N795",
+      "value": 1.7785476446151733,
+      "score": 0.23692655563354492
+    },
+    {
+      "address": "L1N1039",
+      "value": 1.682984471321106,
+      "score": 0.22843025624752045
+    }
+  ]
+}

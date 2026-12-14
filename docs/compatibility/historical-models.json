@@ -1,0 +1,4 @@
+[
+  {"id":"Qwen3.5-9B Q4_K_M","path":"D:/Projects/project2/build/message-classifier-runtime/Qwen_Qwen3.5-9B-Q4_K_M.gguf","evidence":"../../../../local_model_headers.log","status":"旧记录已读 GGUF 头；原路径现已不存在，本轮尚无前向验证。"},
+  {"id":"Gemma-3-4B-IT","path":"D:/Desktop/New folder (4)/panda_repro/models/gemma-3-4b-it","evidence":"../../../../local_model_headers.log","status":"旧记录含两个权重分片的张量头；原路径现已不存在。panda_repro.zip 中未发现权重。"}
+]

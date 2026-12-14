@@ -1,0 +1,288 @@
+{
+  "edit": {
+    "snapshot": "b316b2596fa2a311ff7dd161768ed4b48ec689916f248dcea574d971f3918238",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 5.44634967809543e-05,
+        "before_top": 2,
+        "after_top": 2
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 4.257780528860167e-05,
+        "before_top": 7044,
+        "after_top": 7044
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 2.4793673219392076e-05,
+        "before_top": 294,
+        "after_top": 294
+      }
+    ]
+  },
+  "prune": {
+    "snapshot": "82004082e455e9c817edb38da8d081f0525a30b48b82d8228186b20cc220e3eb",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.0003299059462733567,
+        "before_top": 2,
+        "after_top": 2
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.0003573434369172901,
+        "before_top": 7044,
+        "after_top": 7044
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.0007083698292262852,
+        "before_top": 294,
+        "after_top": 294
+      }
+    ]
+  },
+  "nf4": {
+    "snapshot": "a1b259edc7b76e11c90e23db7d3b2178584e09964c36723ce56acaf77316684f",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 24287560,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.009937357157468796,
+        "before_top": 2,
+        "after_top": 2
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.008027222938835621,
+        "before_top": 7044,
+        "after_top": 7044
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.00631860364228487,
+        "before_top": 294,
+        "after_top": 294
+      }
+    ]
+  },
+  "lora": {
+    "snapshot": "72683043c68ad1913b095b934dd371824b4f364ae46b771377bebc98268469c3",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 5.594846516032703e-05,
+        "before_top": 2,
+        "after_top": 2
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 6.069890514481813e-05,
+        "before_top": 7044,
+        "after_top": 7044
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.00012816830712836236,
+        "before_top": 294,
+        "after_top": 294
+      }
+    ]
+  },
+  "qlora": {
+    "snapshot": "5b7175959f867662fded03b58305a1eb8ea6133ee9825b388543bab006bae44a",
+    "source": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "file_bytes": 40205272,
+    "baseline_file_bytes": 40205240,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.00038002501241862774,
+        "before_top": 204,
+        "after_top": 204
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.0005218463484197855,
+        "before_top": 3424,
+        "after_top": 3424
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.00020003538520541042,
+        "before_top": 5357,
+        "after_top": 5357
+      }
+    ]
+  },
+  "distill": {
+    "snapshot": "b5aedce1dea917df2d15c5a3d1ce17e18de072fdbcd8fd02c669be42a688a993",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.8413621783256531,
+        "before_top": 2,
+        "after_top": 5984
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.8564380407333374,
+        "before_top": 7044,
+        "after_top": 5984
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.8999914526939392,
+        "before_top": 294,
+        "after_top": 5984
+      }
+    ]
+  },
+  "scratch": {
+    "snapshot": "df216b59848d5ad6a21dbfe137e31a4b87c2c6b8c5e6ba424556fd0f6ec8c5b0",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.8447907567024231,
+        "before_top": 2,
+        "after_top": 5984
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.8594247698783875,
+        "before_top": 7044,
+        "after_top": 5984
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.9011890888214111,
+        "before_top": 294,
+        "after_top": 5984
+      }
+    ]
+  },
+  "freeze": {
+    "snapshot": "2c4f9275dba3a541227fc0a0def6f2736b20c6ab869eb618f4b4dd2cd659f12f",
+    "source": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "file_bytes": 40049304,
+    "baseline_file_bytes": 40049272,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.0008149882196448743,
+        "before_top": 2,
+        "after_top": 2
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.000864993198774755,
+        "before_top": 7044,
+        "after_top": 7044
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.0003647565608844161,
+        "before_top": 294,
+        "after_top": 294
+      }
+    ]
+  },
+  "sft": {
+    "snapshot": "55ddcd584045622ada19224512db13326cd597f94a97f0a0c9de4b0d0458e3df",
+    "source": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "file_bytes": 40205272,
+    "baseline_file_bytes": 40205240,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.17512847483158112,
+        "before_top": 204,
+        "after_top": 204
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.19826366007328033,
+        "before_top": 3424,
+        "after_top": 3424
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.022520340979099274,
+        "before_top": 5357,
+        "after_top": 5357
+      }
+    ]
+  },
+  "dpo": {
+    "snapshot": "c628c5521f6230a47c546b9687db3d2c45bc85900febbdf2cdd84b6feccf22b8",
+    "source": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "file_bytes": 40205272,
+    "baseline_file_bytes": 40205240,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.10862913727760315,
+        "before_top": 204,
+        "after_top": 579
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.05840578302741051,
+        "before_top": 3424,
+        "after_top": 3424
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.02877713553607464,
+        "before_top": 5357,
+        "after_top": 5357
+      }
+    ]
+  },
+  "grpo": {
+    "snapshot": "04931a914964fc1c03cf7ec0d162b5a5dcfaf438760ea5d2a1aec61f589377e7",
+    "source": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "file_bytes": 40205272,
+    "baseline_file_bytes": 40205240,
+    "rows": [
+      {
+        "prompt": "河水流入海洋。",
+        "total_variation": 0.0,
+        "before_top": 204,
+        "after_top": 204
+      },
+      {
+        "prompt": "春天来了，树木发芽。",
+        "total_variation": 0.0,
+        "before_top": 3424,
+        "after_top": 3424
+      },
+      {
+        "prompt": "def square(x):",
+        "total_variation": 0.0,
+        "before_top": 5357,
+        "after_top": 5357
+      }
+    ]
+  }
+}

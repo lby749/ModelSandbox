@@ -1,0 +1,324 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 546
+  },
+  "errors": [],
+  "sizes": {
+    "1280": {
+      "viewport": {
+        "x": 218,
+        "y": 151.5,
+        "width": 796,
+        "height": 343.5,
+        "bottom": 495
+      },
+      "footer": {
+        "x": 218,
+        "y": 610,
+        "width": 796,
+        "height": 110,
+        "bottom": 720
+      },
+      "transport": {
+        "x": 232,
+        "y": 681,
+        "width": 768,
+        "height": 32,
+        "bottom": 713
+      },
+      "pageHeight": 720,
+      "windowHeight": 720
+    },
+    "850": {
+      "viewport": {
+        "x": 0,
+        "y": 151.5,
+        "width": 850,
+        "height": 280.5,
+        "bottom": 432
+      },
+      "footer": {
+        "x": 0,
+        "y": 547,
+        "width": 850,
+        "height": 103,
+        "bottom": 650
+      },
+      "transport": {
+        "x": 12,
+        "y": 611,
+        "width": 826,
+        "height": 32,
+        "bottom": 643
+      },
+      "pageHeight": 650,
+      "windowHeight": 650
+    }
+  },
+  "drawers": {
+    "left_open": "drawer-left",
+    "left_after_escape": "",
+    "right_open": "drawer-right",
+    "right_after_escape": ""
+  },
+  "history_filter": {
+    "heading": "运行记录\n6 / 84",
+    "rows": [
+      "↳ Water flows through the valley.granite-moe · c5f2a0",
+      "◇ Water flows through the valley.granite-moe · f8e21c",
+      "↳ Water flows through the valley.granite-moe · 3bb25d",
+      "◇ Water flows through the valley.granite-moe · 269a76",
+      "↳ Water flows through the valley.granite-moe · 39738f",
+      "◇ Water flows through the valley.granite-moe · c7945a"
+    ]
+  },
+  "branch_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.35458\nToken 9 · 过\n逐 Token 激活\n11 / 11 有值\n横轴为 Token 位置 · 虚线为零 · 点击跳转\n与直接父运行对照\n父 4d486e5\n→\ne81616f\n父运行通道值\n0.35458\n本次通道值\n0.35458\n通道差值\n0.0000\n\n下一词 #5290 父运行概率最高的下一词\n\n原始概率变化\n0.011999 个百分点\n总变差距离 TV\n0.0046001\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N957\n1.2893\nL2N1043\n1.2840\nL3N445\n1.2729\nL2N379\n1.2146\nL3N513\n1.2080",
+  "svg_labels": [
+    {
+      "label": "逐 Token 激活，缺失位置断线",
+      "outer": "<svg viewBox=\"0 0 220 58\" role=\"img\" aria-label=\"逐 Token 激活，缺失位置断线\"><path d=\"M8 29H212\" stroke=\"#546271\" stroke-dasharray=\"3 4\"></path><path d=\"M191.6 3v52\" stroke=\"#faf2a7\" stroke-dasharray=\"2 3\"></path><polyline points=\"8,39.24404506953611 28.4,23.88247308052041 48.8,29.829512095358904 69.2,30.928402036645053 89.6,24.841097282299174 110,20.22994629888254 130.4,28.620591940995507 150.8,12.372416056072666 171.2,39.52789706316446 191.6,7 212,35.820126219310886\" fill=\"none\" stroke=\"#e7e4d9\" stroke"
+    }
+  ],
+  "evidence_link_count": 1,
+  "download": {
+    "filename": "observation-e81616fff93f-L0N0-t9.json",
+    "bytes": 3214,
+    "data": {
+      "run": "e81616fff93f4b72a8eeb2df77ba382f",
+      "address": "L0N0",
+      "position": 9,
+      "token": "过",
+      "parent": "4d486e5a92ef4b7e8b85e536272d53de",
+      "first_divergence": null,
+      "reason": null,
+      "current": {
+        "address": "L0N0",
+        "snapshot_id": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "layer": 0,
+        "channel": 0,
+        "flat_channel": 0,
+        "expert": null,
+        "module_path": "transformer.h.0.mlp.c_proj",
+        "tensor_stage": "post_gelu",
+        "adapter": "eager-native-v1",
+        "index_base": 0,
+        "before": 0.35457921028137207,
+        "after": 0.35457921028137207,
+        "series": [
+          -0.1651057004928589,
+          0.08248039335012436,
+          -0.013369442895054817,
+          -0.031080512329936028,
+          0.06703002005815506,
+          0.14134903252124786,
+          0.006115009542554617,
+          0.26799070835113525,
+          -0.1696806102991104,
+          0.35457921028137207,
+          -0.10992158949375153
+        ],
+        "execution": "executed",
+        "route_ids": null,
+        "mean": 0.03912604972720146,
+        "min": -0.1696806102991104,
+        "max": 0.35457921028137207
+      },
+      "reference": {
+        "before": 0.35457921028137207,
+        "after": 0.35457921028137207,
+        "execution": "executed"
+      },
+      "activation_delta": 0.0,
+      "prediction": {
+        "target": 5290,
+        "before": 0.05265609547495842,
+        "after": 0.05277608335018158,
+        "delta": 0.00011998787522315979,
+        "total_variation": 0.004600107669830322,
+        "first_divergence": null,
+        "position": 9,
+        "target_selection": "父运行概率最高的下一词"
+      },
+      "schema": "model-sandbox.observation.v1",
+      "current_run": {
+        "run": "e81616fff93f4b72a8eeb2df77ba382f",
+        "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "model": "tiny",
+        "files": {
+          "model.safetensors": "fc7f190666cbdd3540a31c6b9ca873aa4cb4613a64b12d5d51901236d524d47a",
+          "config.json": "407f1efd78b1b9333e98d5a92fce86c1287a0ade1c6c88f9cb5df79e73fcea40",
+          "tokenizer.json": "cddafc24a9cd9592527164969e097f6b9357d65a74a9d44a1e1acadf19152924"
+        },
+        "backend": "transformers/eager; full-prefix recompute",
+        "spec": {
+          "model": "tiny",
+          "prompt": "山河之间，河流穿过",
+          "rules": [
+            {
+              "address": "L2N1135",
+              "op": "zero",
+              "value": 0,
+              "upper": 1,
+              "position": 9,
+              "phase": "prefill",
+              "source": null,
+              "source_position": 0
+            }
+          ],
+          "parent": "4d486e5a92ef4b7e8b85e536272d53de",
+          "steps": 1,
+          "seed": 42,
+          "temperature": 1,
+          "top_k": 40,
+          "top_p": 1,
+          "capture": {
+            "layers": null,
+            "max_mib": 256
+          },
+          "target": null
+        },
+        "token_ids_through_position": [
+          1,
+          2783,
+          4206,
+          1049,
+          7498,
+          8105,
+          4206,
+          4275,
+          5316,
+          7035
+        ],
+        "recorded_layers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tensor_stage": "post_gelu"
+      },
+      "parent_run": {
+        "run": "4d486e5a92ef4b7e8b85e536272d53de",
+        "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "model": "tiny",
+        "files": {
+          "model.safetensors": "fc7f190666cbdd3540a31c6b9ca873aa4cb4613a64b12d5d51901236d524d47a",
+          "config.json": "407f1efd78b1b9333e98d5a92fce86c1287a0ade1c6c88f9cb5df79e73fcea40",
+          "tokenizer.json": "cddafc24a9cd9592527164969e097f6b9357d65a74a9d44a1e1acadf19152924"
+        },
+        "backend": "transformers/eager; full-prefix recompute",
+        "spec": {
+          "model": "tiny",
+          "prompt": "山河之间，河流穿过",
+          "rules": [],
+          "parent": null,
+          "steps": 1,
+          "seed": 42,
+          "temperature": 1,
+          "top_k": 40,
+          "top_p": 1,
+          "capture": {
+            "layers": null,
+            "max_mib": 256
+          },
+          "target": null
+        },
+        "token_ids_through_position": [
+          1,
+          2783,
+          4206,
+          1049,
+          7498,
+          8105,
+          4206,
+          4275,
+          5316,
+          7035
+        ],
+        "recorded_layers": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "tensor_stage": "post_gelu"
+      },
+      "labels": [],
+      "activation_delta_definition": "child post minus direct parent post at identical prefix",
+      "probability_definition": "next-token probability from raw softmax",
+      "unit": "one token position in one prompt"
+    }
+  },
+  "research": {
+    "text": "神经元\n预测\n训练\n研究\n研究任务\n剂量扫描、消融与恢复\nOptuna 剂量搜索\n固定续写评测\nARC-Easy 标准评测\nInspect AI 生成结果评分\n检查点的参数、梯度与效应\nEasyEdit 局部知识编辑\nLLM Compressor 压缩\n对齐、奖励与 QLoRA\n探针、SAE 与 Tuned Lens\n自定义采集与多通道干预\n插件与可视化面板\n已保存研究\n选择同模型、同通道的研究\n 编辑完整 JSON\nL0N0 · 配对干预\n发现集，每行一条提示\n留出集，每行一条提示\n下一词目标 ID\n加性剂量\n提交研究任务登记到本地 MLflow",
+    "options": [
+      {
+        "value": "",
+        "text": "选择同模型、同通道的研究"
+      }
+    ]
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 548
+  },
+  "trace_before": "Token 回放\n10 / 11",
+  "trace_after": "Token 回放\n1 / 11",
+  "trace_right": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL2N1135\n☆\ntransformer.h.2.mlp.c_proj · post_gelu\n当前激活\n-0.15017\nToken 0 · <bos>\n逐 Token 激活\n11 / 11 有值\n横轴为 Token 位置 · 水平虚线为零 · 点击跳转\n与直接父运行对照\n父 4d486e5\n→\ne81616f\n父运行通道值\n-0.15017\n本次通道值\n-0.15017\n通道差值\n0.0000\n\n下一词 #5576 父运行概率最高的下一词\n\n原始概率变化\n0.0000 个百分点\n总变差距离 TV\n0.0000\n导出此位置的证据 JSON ↓\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL0N740\n2.6530\nL0N255\n2.2917\nL3N261\n2.1110\nL2N705\n2.",
+  "research_matching_options": [
+    {
+      "value": "",
+      "text": "选择同模型、同通道的研究"
+    },
+    {
+      "value": "0cc9ddf20b36466480aa5b3237edf9da",
+      "text": "0cc9ddf2 · 词 #5290"
+    },
+    {
+      "value": "0b884a9d1a0b4d8c840b8a7097bc8dbd",
+      "text": "0b884a9d · 词 #5290"
+    }
+  ],
+  "research_matching_result": "神经元\n预测\n训练\n研究\n研究任务\n剂量扫描、消融与恢复\nOptuna 剂量搜索\n固定续写评测\nARC-Easy 标准评测\nInspect AI 生成结果评分\n检查点的参数、梯度与效应\nEasyEdit 局部知识编辑\nLLM Compressor 压缩\n对齐、奖励与 QLoRA\n探针、SAE 与 Tuned Lens\n自定义采集与多通道干预\n插件与可视化面板\n已保存研究\n选择同模型、同通道的研究\n0cc9ddf2 · 词 #5290\n0b884a9d · 词 #5290\n 编辑完整 JSON\nL2N1135 · 配对干预\n发现集，每行一条提示\n留出集，每行一条提示\n下一词目标 ID\n加性剂量\n提交研究任务登记到本地 MLflow\n剂量与下一词概率\n\nL2N1135 · 目标词 #5290 · 随机对照 L2N852\n\n留出集\n发现集\n\n每个剂量 2 条提示，取提示末位置。表中为相对各自基线的平均变化，单位为百分点。\n\n横轴为剂量，水平线为零。实线为目标，虚线为对照。\n剂量\t目标通道\t随机对照\n-1\t-0.0001175\t—\n0\t0\t—\n1\t0.0001185\t—\n按提示重采样的 95% 区间\n\n历史格式未汇总随机对照均值；原始表中对照行的激活和梯度字段取自目标通道。概率字段可用于比较。\n\n下载逐提示原始数据（Parquet）↓\n实验定义与快照",
+  "second_restore": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 552
+  }
+}

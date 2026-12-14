@@ -1,0 +1,26 @@
+{
+  "model": "qwen35-4B",
+  "tokens": 2,
+  "layers": 32,
+  "full_bytes": 4734083,
+  "records": [
+    {
+      "precision": "int8",
+      "bytes": 57502,
+      "sampled_channels_per_layer": 1024,
+      "max_absolute_error": 0.3125
+    },
+    {
+      "precision": "fp16",
+      "bytes": 74627,
+      "sampled_channels_per_layer": 512,
+      "max_absolute_error": 0.00164794921875
+    },
+    {
+      "precision": "fp32",
+      "bytes": 45080,
+      "sampled_channels_per_layer": 256,
+      "max_absolute_error": 0.0
+    }
+  ]
+}

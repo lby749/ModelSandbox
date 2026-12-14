@@ -1,0 +1,60 @@
+{
+  "gpu_inventory": [
+    {
+      "Name": "OrayIddDriver Device",
+      "DriverVersion": "17.50.19.949",
+      "Status": "Error"
+    },
+    {
+      "Name": "NVIDIA GeForce RTX 5070",
+      "DriverVersion": "32.0.16.1714",
+      "Status": "OK"
+    },
+    {
+      "Name": "MuMu Virtual Display Adapter",
+      "DriverVersion": "20.36.41.498",
+      "Status": "OK"
+    }
+  ],
+  "samples": [
+    {
+      "mode": "default-headless",
+      "flags": [],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "scene_run": "773430cb8e0a41a7b7e591d978cdb6cc",
+      "model": "tiny",
+      "focus": "all",
+      "layers": 4,
+      "width": 1152,
+      "instances": 4608,
+      "overview": false,
+      "canvas_width": 1116,
+      "canvas_height": 685,
+      "median_frame_interval_ms": 5,
+      "sample_count": 60,
+      "hardware_observed": true
+    },
+    {
+      "mode": "headed-d3d11",
+      "flags": [
+        "--use-angle=d3d11"
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "scene_run": "773430cb8e0a41a7b7e591d978cdb6cc",
+      "model": "tiny",
+      "focus": "all",
+      "layers": 4,
+      "width": 1152,
+      "instances": 4608,
+      "overview": false,
+      "canvas_width": 1116,
+      "canvas_height": 685,
+      "median_frame_interval_ms": 5,
+      "sample_count": 60,
+      "hardware_observed": true
+    }
+  ],
+  "note": "帧间隔为 requestAnimationFrame 墙钟间隔，并非 GPU 渲染时间；受同步、窗口与系统负载影响。硬件仅以浏览器实际报告的 renderer 为准。"
+}

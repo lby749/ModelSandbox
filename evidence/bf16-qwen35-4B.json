@@ -1,0 +1,20 @@
+{
+  "model": "qwen35-4B",
+  "tokens": 2,
+  "layers": 32,
+  "full_fp32_bytes": 2051819,
+  "full": {
+    "bytes": 2049733,
+    "finite_values": 1671168,
+    "rounded_values": 0,
+    "max_abs": 0.0,
+    "channels_per_layer": 9216
+  },
+  "compact": {
+    "bytes": 66055,
+    "finite_values": 65536,
+    "rounded_values": 0,
+    "max_abs": 0.0,
+    "channels_per_layer": 512
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model": "granite-moe",
+  "tokens": 2,
+  "layers": 24,
+  "full_bytes": 1586029,
+  "records": [
+    {
+      "precision": "int8",
+      "bytes": 27571,
+      "sampled_channels_per_layer": 1365,
+      "max_absolute_error": 10.75
+    },
+    {
+      "precision": "fp16",
+      "bytes": 30834,
+      "sampled_channels_per_layer": 682,
+      "max_absolute_error": 0.375
+    },
+    {
+      "precision": "fp32",
+      "bytes": 23757,
+      "sampled_channels_per_layer": 341,
+      "max_absolute_error": 0.0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "page_errors": [],
+  "qwen_backend": {
+    "default": "auto",
+    "options": [
+      {
+        "value": "auto",
+        "text": "自动 · TransformerLens"
+      },
+      {
+        "value": "nnsight",
+        "text": "NNsight"
+      },
+      {
+        "value": "native",
+        "text": "PyTorch 原生对照"
+      }
+    ],
+    "selected": "nnsight"
+  },
+  "token_heatmap": {
+    "count": 11,
+    "tokens": [
+      "<bos>",
+      "山",
+      "河",
+      "之",
+      "间",
+      "，",
+      "河",
+      "流",
+      "穿",
+      "过",
+      "程"
+    ],
+    "titles": [
+      "Token 0 · -0.1651057004928589",
+      "Token 1 · 0.08248039335012436",
+      "Token 2 · -0.013369442895054817",
+      "Token 3 · -0.031080512329936028",
+      "Token 4 · 0.06703002005815506",
+      "Token 5 · 0.14134903252124786",
+      "Token 6 · 0.006115009542554617",
+      "Token 7 · 0.26799070835113525",
+      "Token 8 · -0.1696806102991104",
+      "Token 9 · 0.35457921028137207",
+      "Token 10 · -0.10992158949375153"
+    ],
+    "colors": [
+      "rgba(100, 119, 138, 0.55)",
+      "rgba(106, 117, 128, 0.55)",
+      "rgba(101, 116, 131, 0.55)",
+      "rgba(101, 117, 131, 0.55)",
+      "rgba(105, 117, 129, 0.55)",
+      "rgba(109, 118, 127, 0.55)",
+      "rgba(101, 116, 130, 0.55)",
+      "rgba(117, 120, 124, 0.55)",
+      "rgba(100, 119, 138, 0.55)",
+      "rgba(122, 121, 122, 0.55)",
+      "rgba(100, 118, 135, 0.55)"
+    ],
+    "after_click": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n<bos>\n山\n河\n之\n间\n，\n河\n流\n穿\n过\n程\n回放范围与步进\nL0N0\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n-0.013369\nToken 2 · 河\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗\n候选通道\n按 |激活|\nL2N1142\n1.3906\nL0N581\n1.3337\nL3N491\n1.2820\nL1N437\n1.2605\nL2N558\n1.2576"
+  },
+  "benchmark": {
+    "spec": {
+      "model": "tiny-bpe",
+      "task": "arc_easy",
+      "limit": 2,
+      "seed": 42
+    },
+    "http_status": 200,
+    "response": {
+      "job": "9e08646cfb2249a2ac0b1fac1d7b0f03"
+    },
+    "ui_result": "神经元\n预测\n训练\n研究\n研究任务\n剂量扫描、消融与恢复\nOptuna 剂量搜索\n固定续写评测\nARC-Easy 标准评测\nInspect AI 生成结果评分\n检查点的参数、梯度与效应\nEasyEdit 局部知识编辑\nLLM Compressor 压缩\n对齐、奖励与 QLoRA\n探针、SAE 与 Tuned Lens\n自定义采集与多通道干预\n插件与可视化面板\n实验定义\n提交研究任务登记到本地 MLflow\n{\n  \"job\": \"9e08646cfb2249a2ac0b1fac1d7b0f03\",\n  \"backend\": \"lm_eval.simple_evaluate\",\n  \"task\": \"arc_easy\",\n  \"limit\": 2,\n  \"snapshot\": \"97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa\",\n  \"dataset_revision\": \"210d026faf9955653af8916fad021475a3f00453\",\n  \"results\": {\n    \"arc_easy\": {\n      \"name\": \"arc_easy\",\n      \"alias\": \"arc_easy\",\n      \"sample_len\": 2,\n      \"acc,none\": 0,\n      \"acc_stderr,none\": \"N/A\",\n      \"acc_norm,none\": 0,\n      \"acc_norm_stderr,none\": \"N/A\"\n    }\n  },\n  \"samples\": {\n    \"arc_easy\": {\n      \"original\": 2376,\n      \"effective\": 2\n    }\n  }\n}",
+    "job_state": {
+      "id": "9e08646cfb2249a2ac0b1fac1d7b0f03",
+      "kind": "LM Evaluation Harness",
+      "status": "complete",
+      "message": "计算完成",
+      "result": {
+        "job": "9e08646cfb2249a2ac0b1fac1d7b0f03",
+        "backend": "lm_eval.simple_evaluate",
+        "task": "arc_easy",
+        "limit": 2,
+        "snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+        "dataset_revision": "210d026faf9955653af8916fad021475a3f00453",
+        "results": {
+          "arc_easy": {
+            "name": "arc_easy",
+            "alias": "arc_easy",
+            "sample_len": 2,
+            "acc,none": 0,
+            "acc_stderr,none": "N/A",
+            "acc_norm,none": 0,
+            "acc_norm_stderr,none": "N/A"
+          }
+        },
+        "samples": {
+          "arc_easy": {
+            "original": 2376,
+            "effective": 2
+          }
+        }
+      },
+      "ts": 1795195316.5115037,
+      "cancel": 0,
+      "pause": 0
+    }
+  }
+}

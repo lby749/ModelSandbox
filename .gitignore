@@ -1,0 +1,9 @@
+.venv/
+.compression-env/
+.inspect-env/
+.upstream/
+node_modules/
+__pycache__/
+state/
+models/
+*.log

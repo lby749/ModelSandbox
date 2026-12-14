@@ -1,0 +1,12 @@
+{
+  "file": "ModelSandbox-Windows-x64.zip",
+  "bytes": 3682956613,
+  "sha256": "3b3be45438d6f9e9c58ea04fbd34e2e007adf67f121e3cb98438a29eebac5573",
+  "files": 96473,
+  "crc_check": "passed after final update",
+  "entry_assets": [
+    "index-CTg-Aa9x.js",
+    "index-Ug4SK-lA.css"
+  ],
+  "model_weights_included": false
+}

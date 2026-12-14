@@ -1,0 +1,80 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 561
+  },
+  "errors": [],
+  "delayed_completion": {
+    "run": "9da92fe39e1d41008a9d38b9e3fd27b7"
+  },
+  "before_release": {
+    "heading": "Granite 3.1 · 1B MoE · f8e21c9",
+    "model": "granite-moe",
+    "status": "加载模型与配置",
+    "scene": {
+      "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+      "address": "L1E0N0",
+      "position": 6,
+      "ranges": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 563
+    }
+  },
+  "after_release": {
+    "heading": "Granite 3.1 · 1B MoE · f8e21c9",
+    "model": "granite-moe",
+    "status": "已打开 Granite 3.1 · 1B MoE · f8e21c9",
+    "scene": {
+      "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+      "address": "L1E0N0",
+      "position": 6,
+      "ranges": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 563
+    }
+  },
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 564
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "gemma3-4b": {
+    "baseline": "c4409facdd004ec79548cd36321f8e7b",
+    "branch": "4bc2d35c139540d1a7a6a19771c45cd9",
+    "address": "L17N4724",
+    "position": 5,
+    "activation": 2.125,
+    "effect": {
+      "target": 108,
+      "before": 0.5601570010185242,
+      "after": 0.5235704183578491,
+      "delta": -0.03658658266067505,
+      "total_variation": 0.037025194615125656,
+      "first_divergence": null,
+      "position": 5
+    },
+    "device": "cpu",
+    "seconds": 1.3696822999918368,
+    "estimated_bytes": 6845952
+  },
+  "granite-moe": {
+    "baseline": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "branch": "c5f2a05a1710409fbaf98575c42f530f",
+    "address": "L1E30N217",
+    "position": 6,
+    "activation": 11.25,
+    "effect": {
+      "target": 203,
+      "before": 0.4224006235599518,
+      "after": 0.43197283148765564,
+      "delta": 0.009572207927703857,
+      "total_variation": 0.018727488815784454,
+      "first_divergence": null,
+      "position": 6
+    },
+    "device": "cpu",
+    "seconds": 0.4810085999779403,
+    "estimated_bytes": 2322516,
+    "routes": [
+      8,
+      19,
+      25,
+      13,
+      30,
+      28,
+      20,
+      27
+    ]
+  },
+  "sparse_capture": "20de397bafdf4cdaabdeb91a0fe8221e",
+  "statistics_only": "a7e70a5b18bb404392cb6142eef95f81",
+  "paused_resumed": "ec87f53a213348e6afc98ff96db5d97c",
+  "tuned_lens_lookup": "97d4824f35c54152908ce55c601aa15b",
+  "binary_slice": {
+    "bytes": 1572864,
+    "seconds": 0.024062000011326745,
+    "layout": "little-endian FP32 [layer, flattened expert/channel]"
+  }
+}

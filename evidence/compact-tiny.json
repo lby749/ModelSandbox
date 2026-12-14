@@ -1,0 +1,28 @@
+{
+  "model": "tiny",
+  "tokens": 7,
+  "layers": 4,
+  "full_bytes": 349875,
+  "records": [
+    {
+      "precision": "int8",
+      "bytes": 83851,
+      "max_channels_per_layer_position": 468,
+      "max_absolute_error": 0.010434895753860474
+    },
+    {
+      "precision": "fp16",
+      "bytes": 83896,
+      "max_channels_per_layer_position": 390,
+      "max_absolute_error": 0.0006227493286132812
+    },
+    {
+      "precision": "fp32",
+      "bytes": 81888,
+      "max_channels_per_layer_position": 292,
+      "max_absolute_error": 0.0
+    }
+  ],
+  "sparse_coordinates_and_branch": true,
+  "tokens_512_default_bytes": 163741
+}

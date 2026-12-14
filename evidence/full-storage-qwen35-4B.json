@@ -1,0 +1,36 @@
+{
+  "model": "qwen35-4B",
+  "tokens": 2,
+  "layers": 32,
+  "legacy_bytes": 4734091,
+  "tensors_compared": 161,
+  "fp32": {
+    "bytes": 2051782,
+    "max_abs": 0.0,
+    "rmse": 0.0,
+    "exact_vocab": true
+  },
+  "fp16": {
+    "bytes": 2051800,
+    "max_abs": 0.0,
+    "rmse": 0.0,
+    "exact_vocab": true
+  },
+  "int8": {
+    "bytes": 1624260,
+    "max_abs": 0.7105991840362549,
+    "rmse": 0.0039396692662253124,
+    "exact_vocab": true
+  },
+  "fp4": {
+    "bytes": 1216059,
+    "max_abs": 5.03125,
+    "rmse": 0.035265966081280097,
+    "exact_vocab": true
+  },
+  "compact_fp4": {
+    "bytes": 84686,
+    "channels_per_layer": 2048,
+    "max_abs": 2.328125
+  }
+}

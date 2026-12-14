@@ -1,0 +1,86 @@
+[
+  {
+    "repository": "EasyEdit",
+    "commit": "5c519afb14e39c7f70bc5536ebd777a62d8493bf",
+    "files": [
+      {
+        "source": "easyeditor/util/nethook.py",
+        "destination": "vendor/easyeditor/util/nethook.py",
+        "sha256": "f9083d978d505bc7d1c577fc9674c6f6829895fc2e0604013962699bd874ed11"
+      },
+      {
+        "source": "easyeditor/util/device.py",
+        "destination": "vendor/easyeditor/util/device.py",
+        "sha256": "6cfa24e52c8410ac26b51099265541515b6228bc86e1a3473c983d1caf54c4e9"
+      },
+      {
+        "source": "easyeditor/util/hparams.py",
+        "destination": "vendor/easyeditor/util/hparams.py",
+        "sha256": "2c55c0435c397e9cc3b3d0a27187ac15fa9be49a73c98b9dc9e07a6fadca0ead"
+      },
+      {
+        "source": "easyeditor/models/ft/ft_hparams.py",
+        "destination": "vendor/easyeditor/models/ft/ft_hparams.py",
+        "sha256": "ad38fae29dfe6313cd60fb0447079316a26b448dd4f69c7bfc9819eb9c123bd9"
+      },
+      {
+        "source": "easyeditor/models/ft/ft_main.py",
+        "destination": "vendor/easyeditor/models/ft/ft_main.py",
+        "sha256": "f2d48a2f195665b837e109096ff5553791249d857a053c8bf6959a549e02191d"
+      },
+      {
+        "source": "LICENSE",
+        "destination": "vendor/easyeditor/LICENSE",
+        "sha256": "e622cc316e30c7198aeef7aaa0ff5a5260beea1f1c369ea94d0a086af5ae6267"
+      }
+    ]
+  },
+  {
+    "repository": "transformer-debugger",
+    "commit": "c22efe8d5b3e514ac8ff5e15d2441fa1dcaff1d7",
+    "files": [
+      {
+        "source": "neuron_viewer/src/colors.ts",
+        "destination": "apps/web/src/upstream/colors.ts",
+        "sha256": "e0967dbface5338bb68940a0ad95ebfb30871238abc3ab980612687ad81373a8"
+      },
+      {
+        "source": "neuron_viewer/src/tokenRendering.tsx",
+        "destination": "apps/web/src/upstream/tokenRendering.tsx",
+        "sha256": "2b5abfc8b170cb41fb4ebc498b4340ff6a2da4136f813ca903363567319d0815"
+      },
+      {
+        "source": "LICENSE",
+        "destination": "apps/web/src/upstream/LICENSE",
+        "sha256": "d2f3230f50c55f834311552c69902c01fb478d167b785c57c691369a5cb668b5"
+      }
+    ]
+  },
+  {
+    "repository": "AlignmentResearch/tuned-lens",
+    "version": "0.2.0",
+    "source": "tuned_lens/nn/lenses.py",
+    "source_sha256": "6f06829906c6137d9e196e52d73e442bf074894db07dc60bf53afa1bba6d6254",
+    "methods": {
+      "Lens": [
+        "__init__"
+      ],
+      "LogitLens": [
+        "__init__",
+        "transform_hidden",
+        "forward"
+      ]
+    },
+    "destination": "vendor/tuned_lens_core/logit.py",
+    "output_sha256": "7eafa91803f2f1b4399fe16d9d5138660ef81d92be992902ff1e93e0ebd944fd",
+    "modifications": "Keep the four inference methods unchanged. Drop unused pretrained-loading and abstract API imports; defer type annotations."
+  },
+  {
+    "repository": "stanfordnlp/pyvene",
+    "version": "0.1.8",
+    "source": "pyvene/models/intervention_utils.py",
+    "destination": "vendor/pyvene_core/intervention_utils.py",
+    "sha256": "8887ae64f6ba1bbd62c897547b5fb90e35e8fc293525187b692096e5ae876b63",
+    "modifications": "Unchanged module; the resolved channel slice calls the upstream interchange kernel directly."
+  }
+]

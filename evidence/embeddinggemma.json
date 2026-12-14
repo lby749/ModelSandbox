@@ -1,0 +1,34 @@
+{
+  "path": "D:\\Desktop\\New folder (11)\\artifacts\\q4-evaluation\\embeddinggemma-300m-Q4_K_M.gguf",
+  "sha256": "2decb24229f3876b66edee3f0c825edcf3ac46206819ec51aff29fd97e8ce529",
+  "format": "GGUF",
+  "architecture": "EmbeddingGemma",
+  "operation": "embedding",
+  "passed": true,
+  "dimension": 768,
+  "prompts": [
+    "山川与河流",
+    "山川与河流",
+    "城市道路"
+  ],
+  "repeat_max": 0.0,
+  "other_cosine": 0.6728319525718689,
+  "command": [
+    "D:\\Desktop\\New folder (11)\\dist\\native-split-check-20261112\\Vidence\\_internal\\desktop\\runtime\\llama\\vulkan\\llama-server.exe",
+    "-m",
+    "D:\\Desktop\\New folder (11)\\artifacts\\q4-evaluation\\embeddinggemma-300m-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "2570",
+    "--embedding",
+    "--pooling",
+    "mean",
+    "-c",
+    "512",
+    "-ngl",
+    "0",
+    "-t",
+    "4"
+  ]
+}

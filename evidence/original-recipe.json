@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "recipe": "tk_z_median_add",
+  "source": "D:\\Desktop\\New folder (8)\\Qwen35_EvilNeuron\\tk\\core.py",
+  "source_sha256": "a9a6e8802d15cd45bbd5c6931d796745c0f38c84538b4b1347b223bf18b2493a",
+  "snapshot": "a07ca715a9636a64557cf15ade4a583d7f53516ebbb6ace33efbf6f9c305e758",
+  "input": "山间的河流向东流过平原。",
+  "layer": 0,
+  "channel": 0,
+  "median": 2.0044443607330322,
+  "original_delta": 0.10392946863120758,
+  "applied_delta": 0.10392946863120758,
+  "probability_max_error": 0.0,
+  "baseline": "c282748912ae403c9d1f90ee96c39fef",
+  "branch": "9704729431054abeba33cb0bbd5de216",
+  "sel_identity": "原始代码未将该配方命名为 SEL"
+}

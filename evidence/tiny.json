@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "model": {
+    "key": "tiny",
+    "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+    "files": {
+      "model.safetensors": "fc7f190666cbdd3540a31c6b9ca873aa4cb4613a64b12d5d51901236d524d47a",
+      "config.json": "407f1efd78b1b9333e98d5a92fce86c1287a0ade1c6c88f9cb5df79e73fcea40",
+      "tokenizer.json": "cddafc24a9cd9592527164969e097f6b9357d65a74a9d44a1e1acadf19152924"
+    },
+    "family": "gpt2",
+    "layers": 4,
+    "width": 1152,
+    "vocab": 8192,
+    "context": 512,
+    "path": "D:\\Desktop\\New folder (9)\\output\\strict_budget_1m\\model",
+    "stage": "post_gelu",
+    "adapter": "eager-native-v1",
+    "dtype": "float32",
+    "quantization": null,
+    "read_only": false
+  },
+  "device": "cpu",
+  "token_ids": [
+    1,
+    2783,
+    2866
+  ],
+  "errors": {
+    "observer": 0.0,
+    "native": 0.0,
+    "lens": 0.0,
+    "linear_projection": 3.91155481338501e-08,
+    "after_cleanup": 0.0
+  },
+  "layer": 2,
+  "channel": 193,
+  "logit_effect_max": 0.05526484549045563,
+  "projection_bound_max": 1.2757968761434313e-06,
+  "seconds": 0.6573703000030946,
+  "torch": "2.9.1+cu128",
+  "transformers": "5.22.1",
+  "host": "Windows-11-10.0.26300-SP0"
+}

@@ -1,0 +1,36 @@
+{
+  "nnsight": {
+    "passed": true,
+    "logits_native_edited_errors": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "snapshot": "5fc63b55fbdb1d86eee448413473fe2770ff74c714eba19a81cfbe3ed6505df1",
+    "ids": [
+      [
+        57811,
+        100410,
+        57218,
+        103274
+      ]
+    ]
+  },
+  "TransformerLens": {
+    "passed": true,
+    "logits_native_edited_errors": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "snapshot": "5fc63b55fbdb1d86eee448413473fe2770ff74c714eba19a81cfbe3ed6505df1",
+    "ids": [
+      [
+        57811,
+        100410,
+        57218,
+        103274
+      ]
+    ]
+  }
+}

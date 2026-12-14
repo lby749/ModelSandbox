@@ -1,0 +1,111 @@
+{
+  "gemma": {
+    "address": "L17N4724",
+    "overlay": "gemma3\n34 层 × 10,240 个通道",
+    "body_tail": "rl 点击多选。聚焦层后 Shift 拖动框选。地址支持 L0N1..8。反选当前层\nMODEL EXPLORER\n神经元空间\n定位 ↗\ngemma3\n34 层 × 10,240 个通道\n全景\n聚焦层\n层距\n−3.7969\n+3.7969\n原始激活\n基线提示逐通道 z 分数\n干预差值\n双视图\nToken 回放\n6 / 6\nWater\n flows\n through\n the\n valley\n.\n‹\n倒放\n播放\n›\n0.1×\n0.5×\n1×\n2×\n4×\n导出记录 ↓\n神经元\n预测\n训练\n研究\n回放范围与步进\nL17N4724\n☆\nmodel.language_model.layers.17.mlp.down_proj · geglu_product\n当前激活\n0.0000\nToken 5 · .\n单通道干预\n置零\n加性调整\n缩放\n固定值钳制\n创建干预分支 ↗同前缀 Δp #108　-0.036587\n候选通道\n按 |激活|\nL17N2032\n-1.9297\nL17N8224\n-1.7656\nL17N4970\n-1.2656\nL17N1038\n-1.0703\nL17N2100\n1.0313",
+    "dual_canvases": 2,
+    "dual_labels": [
+      "基线",
+      "干预"
+    ]
+  },
+  "granite": {
+    "address": "L1E30N217",
+    "overlay": "granitemoe\n24 层 × 32 个专家 × 512 个通道",
+    "body_tail": "6\n◇ 山河之间，河流穿过\ntiny · 4d486e\n层与收藏\n全部层\nLayer 1\n已选通道\n1\nCtrl 点击多选。聚焦层后 Shift 拖动框选。地址支持 L0N1..8。反选当前层\nMODEL EXPLORER\n神经元空间\n定位 ↗\n基线\n干预\ngranitemoe\n24 层 × 32 个专家 × 512 个通道\n全景\n聚焦层\n层距\n−136.00\n+136.00\n原始激活\n基线提示逐通道 z 分数\n干预差值\n双视图\nToken 回放\n7 / 7\nWater\n flows\n through\n the\n val\nley\n.\n‹\n倒放\n播放\n›\n0.1×\n0.5×\n1×\n2×\n4×\n导出记录 ↓\n神经元\n预测\n训练\n研究\n回放范围与步进\n\n专家 E30 · 已执行\n\nL1E30N217\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[30] · swiglu_product\n当前激活\n0.0000\nToken 6 · .\n单通道干预\n置零\n加性调整\n缩放\n固定值钳制\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\nL1E27N44\n-3.7188\nL1E27N260\n-3.5938",
+    "unrouted": true,
+    "unrouted_tail": "EXPLORER\n神经元空间\n定位 ↗\n基线\n干预\ngranitemoe\n24 层 × 32 个专家 × 512 个通道\n全景\n聚焦层\n层距\n−136.00\n+136.00\n原始激活\n基线提示逐通道 z 分数\n干预差值\n双视图\nToken 回放\n7 / 7\nWater\n flows\n through\n the\n val\nley\n.\n‹\n倒放\n播放\n›\n0.1×\n0.5×\n1×\n2×\n4×\n导出记录 ↓\n神经元\n预测\n训练\n研究\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n单通道干预\n置零\n加性调整\n缩放\n固定值钳制\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\nL1E27N44\n-3.7188\nL1E27N260\n-3.5938",
+    "range_body": "◈ Model Sandbox\n/\n机制研究实验台\n本地工作区\n实验工作区\n模型快照\n自建 GPT‑2 · 中文\n自建 GPT‑2 · BPE\nQwen2.5 · 0.5B\nGPA‑v1.5 · 文本主干\nQwen3.5 · 0.8B\nQwen3.5 · 2B\nQwen3.5 · 4B\nGranite 3.1 · 1B MoE\nGemma 3 · 4B IT\nck-07853f930d64\nck-1074702e9f58\nck-1ed024528f63\nck-343bb55aaa88\nck-398ce6a13897\nck-49286774508d\nck-4b188cac72b9\nck-4e70af5984e2\nck-536c79aea0ff\nck-5451b151269d\nck-826d4a1b5d39\nck-9ff03f2638d6\nck-a382f9f5958c\nck-adaf04a7b4ee\nck-c6f3c35ec78d\nck-df8ca0037b57\nck-f55e180e4be1\n输入提示\n生成 Token 数\n▶ 运行实验\n运行记录\n29\n◇ 观察暂停与恢复。\ntiny · ec87f5\n◇ 河流\ntiny · a7e70a\n◇ 群山相连，河流穿过。\ntiny · 20de39\n↳ Water flows through the valley.\ngranite-moe · c5f2a0\n◇ Water flows through the valley.\ngranite-moe · f8e21c\n↳ Water flows through the valley.\ngemma3-4b · 4bc2d3\n◇ Water flows through the valley.\ngemma3-4b · c4409f\n◇ 山河之间，河流穿过\nck-07853f930d644f319750d8d3397b0ba6 · 585c81\n◇ 山河之间，河流穿过\ntiny · 662694\n↳ 山河之间，河流穿过\ntiny · aef237\n◇ 山河之间，河流穿过\ntiny · 773430\n◇ 风吹过水面。\ntiny · dc8f98\n◇ 风吹过水面。\ntiny · ed92e2\n◇ 岩石覆盖山坡。\ntiny · eba2fc\n◇ 河面上结了冰。\ntiny · 10973f\n◇ 树木生长在山上。\ntiny · 0df80e\n◇ 河水向东流过山谷。\ntiny · d08f75\n↳ Water flows through the valley.\ngranite-moe · 3",
+    "focus": "1",
+    "probability_sections": [
+      {
+        "title": "L1 解码估计 · Logit Lens",
+        "rows": 8,
+        "text": "L1 解码估计 · Logit Lens\nassociations #43330\n1.405%\nexceptions #14735\n1.405%\nprobabilities #35992\n0.568%\ndmg #41678\n0.533%\nadditions #42103\n0.486%\n//@ #22766\n0.390%\nxk #29640\n0.344%\nipa #35060\n0.237%\n其余词表（Top 8 以外） 94.632%"
+      },
+      {
+        "title": "最终原始分布",
+        "rows": 8,
+        "text": "最终原始分布\n␣ #203\n43.197%\nThe #886\n12.376%\n␣ #225\n3.546%\n<|end_of_text|> #0\n3.546%\nIt #2030\n2.437%\n␣ #1659\n2.151%\n␣ #664\n1.016%\nI #439\n1.016%\n其余词表（Top 8 以外） 30.715%"
+      },
+      {
+        "title": "采样分布",
+        "rows": 8,
+        "text": "采样分布\n␣ #203\n51.319%\nThe #886\n14.703%\n␣ #225\n4.213%\n<|end_of_text|> #0\n4.213%\nIt #2030\n2.895%\n␣ #1659\n2.555%\nI #439\n1.207%\nA #399\n1.207%\n其余词表（Top 8 以外） 17.689%"
+      }
+    ],
+    "dual_canvases": 1,
+    "dual_labels": [],
+    "range_selection_count": "3",
+    "range_scene": {
+      "run": "c5f2a05a1710409fbaf98575c42f530f",
+      "address": "L1E30N217",
+      "position": 6,
+      "ranges": [
+        [
+          1,
+          15577,
+          15579
+        ]
+      ],
+      "revision": 18
+    },
+    "range_error": []
+  },
+  "raf": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "median_ms": 110,
+    "samples": 60,
+    "canvas_count": 1,
+    "canvas_width": 1116,
+    "canvas_height": 685
+  },
+  "tiny": {
+    "spec": {
+      "model": "tiny",
+      "prompt": "山河之间，河流穿过",
+      "steps": 1
+    },
+    "ui_run": "b42ae510e0c14cd586b853a9452e66b8",
+    "sdk_run": "a8316aa8f09e421885d51bd0bbd9aab7",
+    "position": 9,
+    "comparison": {
+      "target": 5290,
+      "before": 0.05265609547495842,
+      "after": 0.05265609547495842,
+      "delta": 0.0,
+      "total_variation": 0.0,
+      "first_divergence": null,
+      "position": 9
+    },
+    "ui_record": {
+      "ids": [
+        1,
+        2783,
+        4206,
+        1049,
+        7498,
+        8105,
+        4206,
+        4275,
+        5316,
+        7035,
+        5290
+      ],
+      "tokens": [
+        "<bos>",
+        "山",
+        "河",
+        "之",
+        "间",
+        "，",
+        "河",
+        "流",
+        "穿",
+        "过",
+        "程"
+      ]
+    }
+  },
+  "errors": []
+}

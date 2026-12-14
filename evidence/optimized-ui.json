@@ -1,0 +1,129 @@
+{
+  "steps": [
+    {
+      "name": "open_granite_branch",
+      "new_color_requests": [
+        "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=9&compact=true&layers=1&standardized=false",
+        "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=6&compact=true&layers=1&standardized=false"
+      ],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "raw",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "executed",
+      "new_color_requests": [],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E30 · 已执行\n\nL1E30N217\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[30] · swiglu_product\n当前激活\n0.0000\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\nL1E",
+      "mode": "raw",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "unrouted",
+      "new_color_requests": [],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "raw",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "z",
+      "new_color_requests": [
+        "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=6&compact=true&layers=1&standardized=true"
+      ],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "z",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "raw_again",
+      "new_color_requests": [],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "raw",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "delta",
+      "new_color_requests": [
+        "http://127.0.0.1:8764/api/runs/f8e21c92ec964ecbb1a71ff4094ff603/colors?position=6&compact=true&layers=1&standardized=false"
+      ],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "delta",
+      "canvases": 1,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "dual",
+      "new_color_requests": [],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "raw",
+      "canvases": 2,
+      "replay": "Token 回放\n7 / 7"
+    },
+    {
+      "name": "previous_token",
+      "new_color_requests": [
+        "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=5&compact=true&layers=1&standardized=false",
+        "http://127.0.0.1:8764/api/runs/f8e21c92ec964ecbb1a71ff4094ff603/colors?position=5&compact=true&layers=1&standardized=false"
+      ],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 5 · ley\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #30　0.0000\n候选通道\n按 |激活|\nL1E28N480\n102.50\nL1E15N455\n-81.000\nL1E28N12\n-37.000\nL1",
+      "mode": "raw",
+      "canvases": 2,
+      "replay": "Token 回放\n6 / 7"
+    },
+    {
+      "name": "return_token",
+      "new_color_requests": [],
+      "right_text": "神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\n\n专家 E0 · 当前 Token 未路由到此专家\n\nL1E0N0\n☆\nmodel.layers.1.block_sparse_moe.experts.down_proj[0] · swiglu_product\n当前激活\n—\nToken 6 · .\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #203　0.0095722\n候选通道\n按 |激活|\nL1E27N85\n-5.1563\nL1E27N325\n4.5000\nL1E30N465\n-4.1250\n",
+      "mode": "raw",
+      "canvases": 2,
+      "replay": "Token 回放\n7 / 7"
+    }
+  ],
+  "page_errors": [],
+  "colors_responses": [
+    {
+      "url": "http://127.0.0.1:8764/api/runs/773430cb8e0a41a7b7e591d978cdb6cc/colors?position=0&compact=true&layers=0%2C1%2C2%2C3&standardized=false",
+      "status": 200,
+      "payload_bytes": 18432
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/773430cb8e0a41a7b7e591d978cdb6cc/colors?position=9&compact=true&layers=0%2C1%2C2%2C3&standardized=false",
+      "status": 200,
+      "payload_bytes": 18432
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=9&compact=true&layers=1&standardized=false",
+      "status": 422,
+      "payload_bytes": 31
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=6&compact=true&layers=1&standardized=false",
+      "status": 200,
+      "payload_bytes": 65536
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=6&compact=true&layers=1&standardized=true",
+      "status": 200,
+      "payload_bytes": 65536
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/f8e21c92ec964ecbb1a71ff4094ff603/colors?position=6&compact=true&layers=1&standardized=false",
+      "status": 200,
+      "payload_bytes": 65536
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/c5f2a05a1710409fbaf98575c42f530f/colors?position=5&compact=true&layers=1&standardized=false",
+      "status": 200,
+      "payload_bytes": 65536
+    },
+    {
+      "url": "http://127.0.0.1:8764/api/runs/f8e21c92ec964ecbb1a71ff4094ff603/colors?position=5&compact=true&layers=1&standardized=false",
+      "status": 200,
+      "payload_bytes": 65536
+    }
+  ]
+}

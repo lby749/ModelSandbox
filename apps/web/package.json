@@ -1,0 +1,8 @@
+{
+  "name": "model-sandbox-observatory",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "vite build"},
+  "dependencies": {"@react-three/fiber": "^9.3.0", "react": "^19.1.0", "react-dom": "^19.1.0", "three": "^0.180.0"},
+  "devDependencies": {"vite": "^7.1.0"}
+}

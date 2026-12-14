@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>通道检查器</title>
+<style>body{font:15px system-ui;background:#15202c;color:#edf5fb;padding:16px}b{font:22px monospace;color:#fbf18a}button{padding:7px 12px;background:#263950;color:white;border:1px solid #7190a7;border-radius:5px}output{display:block;margin:12px 0}</style>
+<h3>Model Sandbox · 通道检查器</h3><b id="address">等待宿主</b><output id="value"></output><button id="refresh">读取当前通道</button>
+<script>
+const req=new Map();let serial=0;
+function send(method,params){const id=++serial;parent.postMessage({jsonrpc:'2.0',id,method,params},'*');return new Promise((ok,no)=>req.set(id,{ok,no}));}
+function show(result){let v=result?.structuredContent||result;if(!v?.scene&&result?.content?.[0]?.text){try{v=JSON.parse(result.content[0].text)}catch{}}
+if(!v?.scene)return;address.textContent=v.scene.address||'尚未选中';value.textContent=v.scene.run?'Token '+v.scene.position+' · 激活 '+String(v.value??'未采集'):v.status;}
+window.addEventListener('message',e=>{if(e.source!==parent||e.data?.jsonrpc!=='2.0')return;const m=e.data;
+if(req.has(m.id)){const d=req.get(m.id);req.delete(m.id);m.error?d.no(Error(m.error.message)):d.ok(m.result);}
+if(m.method==='ui/notifications/tool-result')show(m.params);});
+refresh.onclick=async()=>{try{show(await send('tools/call',{name:'scene_card',arguments:{}}))}catch(e){value.textContent=e.message}};
+send('ui/initialize',{appInfo:{name:'model-sandbox-inspector',version:'1.0.0'},appCapabilities:{},protocolVersion:'2026-01-26'}).then(()=>{
+parent.postMessage({jsonrpc:'2.0',method:'ui/notifications/initialized',params:{}},'*');address.textContent='宿主已连接';}).catch(e=>value.textContent=e.message);
+</script></html>

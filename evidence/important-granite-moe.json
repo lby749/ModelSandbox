@@ -1,0 +1,49 @@
+{
+  "model": "granite-moe",
+  "layers": 24,
+  "tokens": 2,
+  "positions_checked": 48,
+  "global_limit": 4,
+  "light_budget_kib": 128,
+  "full_bytes": 667593,
+  "compact_bytes": 95557,
+  "minimal_bytes": 5454,
+  "ranked": [
+    {
+      "address": "L5E4N46",
+      "layer": 5,
+      "channel": 2094,
+      "position": 0,
+      "score": 3466.018798828125,
+      "routed_weight": 0.99609375,
+      "pinned": false
+    },
+    {
+      "address": "L23E21N243",
+      "layer": 23,
+      "channel": 10995,
+      "position": 0,
+      "score": 2862.74951171875,
+      "routed_weight": 0.9296875,
+      "pinned": false
+    },
+    {
+      "address": "L23E21N161",
+      "layer": 23,
+      "channel": 10913,
+      "position": 0,
+      "score": 2487.282470703125,
+      "routed_weight": 0.9296875,
+      "pinned": false
+    },
+    {
+      "address": "L5E4N306",
+      "layer": 5,
+      "channel": 2354,
+      "position": 0,
+      "score": 2293.269287109375,
+      "routed_weight": 0.99609375,
+      "pinned": false
+    }
+  ]
+}

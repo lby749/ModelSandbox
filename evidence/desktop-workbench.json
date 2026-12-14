@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "desktop_port_auto_discovery": true,
+  "native_webview_navigation": "http://127.0.0.1:7248",
+  "mcp_tool_count": 46,
+  "model": "independent random Llama fixture",
+  "causal_delta": 0.9999999776482582,
+  "projection_delta": 0.4999999850988388,
+  "kv_max_difference": 0.0,
+  "labeled_snapshot": [
+    {
+      "address": "L0N3",
+      "tag": "河流用词",
+      "level": "假设",
+      "note": "验收用假设",
+      "run": "07baa9814405459f84818cab5346ab50",
+      "position": 1
+    }
+  ],
+  "chat_input_tokens": 6,
+  "chat_output_tokens": 2,
+  "changed_channels": 1152,
+  "procedure_events": 59
+}

@@ -1,0 +1,85 @@
+{
+  "model": "qwen35-4B",
+  "layers": 32,
+  "tokens": 2,
+  "positions_checked": 64,
+  "global_limit": 8,
+  "light_budget_kib": 128,
+  "full_bytes": 2051818,
+  "compact_bytes": 95411,
+  "minimal_bytes": 7125,
+  "ranked": [
+    {
+      "address": "L26N1",
+      "layer": 26,
+      "channel": 1,
+      "position": 1,
+      "score": 79.5821762084961,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L27N550",
+      "layer": 27,
+      "channel": 550,
+      "position": 1,
+      "score": 44.72478103637695,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L18N605",
+      "layer": 18,
+      "channel": 605,
+      "position": 0,
+      "score": 30.232036590576172,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L22N9",
+      "layer": 22,
+      "channel": 9,
+      "position": 1,
+      "score": 25.9119930267334,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L25N1",
+      "layer": 25,
+      "channel": 1,
+      "position": 1,
+      "score": 21.868173599243164,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L6N188",
+      "layer": 6,
+      "channel": 188,
+      "position": 0,
+      "score": 20.813907623291016,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L22N6",
+      "layer": 22,
+      "channel": 6,
+      "position": 1,
+      "score": 17.294490814208984,
+      "routed_weight": 1.0,
+      "pinned": false
+    },
+    {
+      "address": "L31N4329",
+      "layer": 31,
+      "channel": 4329,
+      "position": 0,
+      "score": 16.628271102905273,
+      "routed_weight": 1.0,
+      "pinned": false
+    }
+  ]
+}

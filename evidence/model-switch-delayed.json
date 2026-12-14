@@ -1,0 +1,88 @@
+{
+  "original_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 558
+  },
+  "errors": [],
+  "delayed_completion": {
+    "url": "http://127.0.0.1:8764/api/jobs/0a6316552f9542bc8514ea8b03f85b46",
+    "result": {
+      "run": "0a6316552f9542bc8514ea8b03f85b46"
+    }
+  },
+  "before_release": {
+    "heading": "Granite 3.1 · 1B MoE · f8e21c9",
+    "model": "granite-moe",
+    "overlay": [
+      "全栈横放层栈 · 24 层 × 32 个专家 × 512 个通道本次记录 L1 · 其余层显示轮廓总览显示分块均值 · 点击展开真实通道"
+    ],
+    "scene": {
+      "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+      "address": "L1E0N0",
+      "position": 6,
+      "ranges": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 560
+    }
+  },
+  "after_release": {
+    "heading": "Granite 3.1 · 1B MoE · f8e21c9",
+    "model": "granite-moe",
+    "overlay": [
+      "全栈横放层栈 · 24 层 × 32 个专家 × 512 个通道本次记录 L1 · 其余层显示轮廓总览显示分块均值 · 点击展开真实通道"
+    ],
+    "scene": {
+      "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+      "address": "L1E0N0",
+      "position": 6,
+      "ranges": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "camera": null,
+      "focus": null,
+      "layout": null,
+      "revision": 560
+    }
+  },
+  "status": "已打开 自建 GPT‑2 · 中文 的最近记录",
+  "restored_scene": {
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "address": "L1E30N217",
+    "position": 6,
+    "ranges": [
+      [
+        1,
+        15577,
+        15577
+      ]
+    ],
+    "camera": null,
+    "focus": 1,
+    "layout": "horizontal-stack",
+    "revision": 561
+  }
+}

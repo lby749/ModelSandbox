@@ -1,0 +1,70 @@
+{
+  "palette": {
+    "training": "#d5a1ff",
+    "activation": "#f3fa54",
+    "ablation": "#fff4d2",
+    "connection": "#ff9cdd",
+    "view": "#d8e1ed",
+    "tag": "#fece97"
+  },
+  "backgrounds": [
+    "#121b26",
+    "#18232f",
+    "#17202d",
+    "#354657",
+    "#302d42",
+    "#384857"
+  ],
+  "ratios": {
+    "training": [
+      8.57,
+      7.86,
+      8.1,
+      4.79,
+      6.57,
+      4.65
+    ],
+    "activation": [
+      15.38,
+      14.1,
+      14.53,
+      8.6,
+      11.78,
+      8.34
+    ],
+    "ablation": [
+      15.8,
+      14.48,
+      14.93,
+      8.83,
+      12.11,
+      8.56
+    ],
+    "connection": [
+      9.13,
+      8.37,
+      8.63,
+      5.1,
+      7,
+      4.95
+    ],
+    "view": [
+      13.15,
+      12.05,
+      12.42,
+      7.35,
+      10.07,
+      7.13
+    ],
+    "tag": [
+      11.97,
+      10.97,
+      11.31,
+      6.69,
+      9.17,
+      6.49
+    ]
+  },
+  "minimum": 4.65,
+  "method": "Relative sRGB luminance, nominal colors. WebGL marker material bypasses tone mapping and lighting."
+}

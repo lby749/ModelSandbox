@@ -1,0 +1,87 @@
+{
+  "original_scene": {
+    "run": "773430cb8e0a41a7b7e591d978cdb6cc",
+    "address": "L2N960",
+    "position": 9,
+    "ranges": [
+      [
+        2,
+        960,
+        960
+      ]
+    ],
+    "camera": [
+      0.5456525670980312,
+      5.929372591932755,
+      -0.6115016118368004,
+      -5.8967378908515755,
+      0.04718999989181324,
+      -14.616698259553331
+    ],
+    "focus": null,
+    "layout": "horizontal-stack",
+    "revision": 12
+  },
+  "environment": "独立 Edge；强制 reload，连接 8877",
+  "branch": "b76babcbcecd42248069db4c65a9245a",
+  "page_errors": [],
+  "post_requests": [
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:8877/api/scene"
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:8877/api/scene"
+    }
+  ],
+  "visible_text": "◈ Model Sandbox\n/\n机制研究实验台\n本地工作区\n实验工作区\n模型快照\n自建 GPT‑2 · 中文\n自建 GPT‑2 · BPE\nQwen2.5 · 0.5B\nGPA‑v1.5 · 文本主干\nQwen3.5 · 0.8B\nQwen3.5 · 2B\nQwen3.5 · 4B\nGranite 3.1 · 1B MoE\nGemma 3 · 4B IT\n接入本地模型模型对话\n输入提示\n生成 Token 数\n▶ 运行实验\n运行记录\n12\n◇ Hello.\ngemma3-4b · f0a59c\n↳ 山河之间，河流穿过\ntiny · b76bab\n◇ Hello.\ngranite-moe · 316cd7\n◇ 山河之间，河流穿过\ntiny · 3652f3\n◇ Hello.\nqwen35-4B · 0cf319\n◇ Hello.\nqwen35-2B · 6a395d\n◇ Hello.\nqwen35-0.8B · 030e8e\n◇ Hello.\ngpa · 98772a\n◇ Hello.\nqwen · 60de6e\n◇ Hello.\ntiny-bpe · 15bb36\n◇ Hello.\ntiny · c358f0\n◇ 山河之间，河流穿过\ntiny · 773430\n层与收藏\n全部层\nLayer 0\nLayer 1\nLayer 2\nLayer 3\n已选通道\n1\nCtrl 点击多选。聚焦层后 Shift 拖动框选。地址支持 L0N1..8。反选当前层\nMODEL EXPLORER\n神经元空间\n定位 ↗\n放大画布\n对话\n操作轨迹\n检查 L0N3\n接入模型\ngpt2\n横放层栈 · 4 层 × 1,152 个通道\nL0N3\n看 查看\n调 激活\n零 消融\n连 连接\n签 标签\nCodex QA 多标记测试\n←\n→\n＋\n−\n全景\n聚焦层\n上一视角\n层距\n训 微调\n调 激活\n零 消融\n连 连线\n看 查看\n签 标签\nWASD 移动 · 空格 / Ctrl 升降 · Shift 加速 · 左拖旋转 · 右拖平移 · 右键检查\n−2.6530\n+2.6530\n原始激活\n基线提示逐通道 z 分数\n干预差值\n双视图\nToken 回放\n10 / 11\n<bos>\n山\n河\n之\n间\n，\n河\n流\n穿\n过\n程\n‹\n倒放\n播放\n›\n0.1×\n0.5×\n1×\n2×\n4×\n导出记录 ↓\n神经元\n预测\n训练\n研究\n按 Token 查看激活\n回放范围与步进\nL0N3\n☆\ntransformer.h.0.mlp.c_proj · post_gelu\n当前激活\n0.0000\nToken 9 · 过\n选中通道干预\n置零\n加性调整\n缩放\n固定值钳制\ntk/core.py · 投影输入范数\nsrc/steer.py · 层输出残差范数\n创建干预分支 ↗同前缀 Δp #5290　-0.000082701\n候选通道\n按 |激活|\nL2N1135\n1.5029\nL2N957\n1.2891\nL2N1043\n1.2835\nL3N445\n1.2734\nL2N379\n1.2148",
+  "timeline_before": {
+    "min": "0",
+    "max": "75",
+    "value": "0",
+    "panel": [
+      "操作轨迹 · 按事件重绘×播放流程0.5×1×2×4× 只看 Agent 跟随 Agent看 GUIsceneL0N3　200看 GUIsceneL0N0　200签 SDKlabelsL0N3　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsgemma3-4b　200看 SDKsceneL2N960　200签 SDKlabelsL0N3　200看 GUIsceneL0N3　200看 GUIsceneL0N0　200签 SDKlabelsL0N3　200看 SDKexperiments/结束　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 APIexperiments/结束　200看 APIexperiments/进度　200连 SDKexperimentstiny　200看 APIexperiments/进度　200看 SDKexperiments/结束　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperimentsgranite-moe　200看 SDKexperimentstiny　200看 APIexperiments/进度　200看 APIexperimentsqwen35-4B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsqwen35-2B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 APIexperiments/进度　200看 APIexperimentsqwen35-0.8B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsgpa　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsqwen　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentstiny-bpe　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentstiny　200看 GUI检查通道L2N960　200看 GUIsceneL2N960　200"
+    ]
+  },
+  "timeline_after": {
+    "value": "75",
+    "panel": [
+      "操作轨迹 · 按事件重绘×播放流程0.5×1×2×4× 只看 Agent 跟随 Agent看 GUIsceneL0N3　200看 GUIsceneL0N0　200签 SDKlabelsL0N3　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsgemma3-4b　200看 SDKsceneL2N960　200签 SDKlabelsL0N3　200看 GUIsceneL0N3　200看 GUIsceneL0N0　200签 SDKlabelsL0N3　200看 SDKexperiments/结束　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 APIexperiments/结束　200看 APIexperiments/进度　200连 SDKexperimentstiny　200看 APIexperiments/进度　200看 SDKexperiments/结束　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 SDKexperiments/进度　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperimentsgranite-moe　200看 SDKexperimentstiny　200看 APIexperiments/进度　200看 APIexperimentsqwen35-4B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsqwen35-2B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 GUIsceneL2N960　200看 APIexperiments/进度　200看 APIexperimentsqwen35-0.8B　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsgpa　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentsqwen　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentstiny-bpe　200看 APIexperiments/结束　200看 APIexperiments/进度　200看 APIexperiments/进度　200看 APIexperimentstiny　200看 GUI检查通道L2N960　200看 GUIsceneL2N960　200"
+    ],
+    "canvas_hash_before": "06ed1b8fc068f957cc23437127fb1e41da07da3bc4ea14a97a0e2e04c3e8213d",
+    "canvas_hash_after": "e1d7cf904df6ca7ba70a8a2eb05ea0fcb21ef4f6801b8e57bace4517194d731b",
+    "requests": []
+  },
+  "play_paused": true,
+  "playback_requests": [],
+  "label_cleanup": {
+    "run": "b76babcbcecd42248069db4c65a9245a",
+    "address": "L0N3",
+    "tag": "Codex QA 多标记测试",
+    "labels": []
+  },
+  "restored_scene": {
+    "run": "773430cb8e0a41a7b7e591d978cdb6cc",
+    "address": "L2N960",
+    "position": 9,
+    "ranges": [
+      [
+        2,
+        960,
+        960
+      ]
+    ],
+    "camera": [
+      0.5456525670980312,
+      5.929372591932755,
+      -0.6115016118368004,
+      -5.8967378908515755,
+      0.04718999989181324,
+      -14.616698259553331
+    ],
+    "focus": null,
+    "layout": "horizontal-stack",
+    "revision": 15
+  }
+}

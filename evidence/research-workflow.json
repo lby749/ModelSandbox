@@ -1,0 +1,485 @@
+{
+  "fits": {
+    "sae": {
+      "fit": "794cdedf9817415db2a448c2709f0f52",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "spec": {
+        "method": "sae",
+        "discovery": [
+          "d08f75b5d9ed49909153051eda3edc5e",
+          "0df80ee518144dccbb9daab9c6ca8d02"
+        ],
+        "holdout": [
+          "10973fe3b36544a582b81b4c0b65153d",
+          "eba2fc6ea27f412b9f823c418bf0e941"
+        ],
+        "layer": 1,
+        "labels": {
+          "d08f75b5d9ed49909153051eda3edc5e": 1,
+          "0df80ee518144dccbb9daab9c6ca8d02": 0,
+          "10973fe3b36544a582b81b4c0b65153d": 1,
+          "eba2fc6ea27f412b9f823c418bf0e941": 0
+        },
+        "steps": 4,
+        "features": 16,
+        "seed": 42
+      },
+      "plugin": {
+        "algorithm": "sae",
+        "version": "1",
+        "requires": "captured residuals",
+        "protocol": "1",
+        "scope": "one snapshot and layer",
+        "backend": "PyTorch",
+        "input_schema": "Fit"
+      },
+      "metrics": {
+        "method": "ReLU SAE; L1 coefficient .01",
+        "address_namespace": "SAE:fit_id:F<index>",
+        "holdout_mse": 1.0684690475463867,
+        "active_features": 4.4375,
+        "features": 16,
+        "examples": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3813711404800415,
+            0.3066784143447876,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.16984078288078308,
+            0.07519632577896118,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.007659852504730225,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0852833092212677,
+            0.0,
+            0.0,
+            0.377899169921875,
+            0.0,
+            0.0,
+            0.9665306806564331,
+            0.0,
+            0.3467331528663635,
+            0.0,
+            0.0,
+            0.0,
+            0.23197445273399353,
+            0.0,
+            0.051301587373018265,
+            0.8278483152389526
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.30563145875930786,
+            0.072699636220932,
+            0.4291743040084839,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.3712865710258484,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5006067752838135,
+            0.5546119213104248,
+            0.0,
+            0.0,
+            0.4172741770744324
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.6017080545425415,
+            0.2660864591598511,
+            0.2663615345954895,
+            0.0,
+            0.08099338412284851,
+            0.0,
+            0.2407170981168747,
+            0.0
+          ],
+          [
+            0.0,
+            0.2553200423717499,
+            0.0,
+            0.14707320928573608,
+            0.0,
+            0.0,
+            0.5766986012458801,
+            0.0,
+            0.06242598965764046,
+            0.0,
+            0.08686736971139908,
+            0.39443594217300415,
+            0.5140721797943115,
+            0.7320326566696167,
+            0.0,
+            0.13374599814414978
+          ],
+          [
+            0.0,
+            0.0,
+            0.1449958235025406,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.46259602904319763,
+            0.0,
+            0.0,
+            0.7230091094970703,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "probe": {
+      "fit": "6c8659d4901b41b9a0c753b92c361914",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "spec": {
+        "method": "probe",
+        "discovery": [
+          "d08f75b5d9ed49909153051eda3edc5e",
+          "0df80ee518144dccbb9daab9c6ca8d02"
+        ],
+        "holdout": [
+          "10973fe3b36544a582b81b4c0b65153d",
+          "eba2fc6ea27f412b9f823c418bf0e941"
+        ],
+        "layer": 1,
+        "labels": {
+          "d08f75b5d9ed49909153051eda3edc5e": 1,
+          "0df80ee518144dccbb9daab9c6ca8d02": 0,
+          "10973fe3b36544a582b81b4c0b65153d": 1,
+          "eba2fc6ea27f412b9f823c418bf0e941": 0
+        },
+        "steps": 4,
+        "features": 16,
+        "seed": 42
+      },
+      "plugin": {
+        "algorithm": "probe",
+        "version": "1",
+        "requires": "captured residuals",
+        "protocol": "1",
+        "scope": "one snapshot and layer",
+        "backend": "PyTorch",
+        "input_schema": "Fit"
+      },
+      "metrics": {
+        "method": "binary logistic probe / prompt-final residual",
+        "probability": [
+          0.3353680372238159,
+          0.33544304966926575
+        ],
+        "holdout_accuracy": 0.5,
+        "labels": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "tuned_lens": {
+      "fit": "97d4824f35c54152908ce55c601aa15b",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "spec": {
+        "method": "tuned_lens",
+        "discovery": [
+          "d08f75b5d9ed49909153051eda3edc5e",
+          "0df80ee518144dccbb9daab9c6ca8d02"
+        ],
+        "holdout": [
+          "10973fe3b36544a582b81b4c0b65153d",
+          "eba2fc6ea27f412b9f823c418bf0e941"
+        ],
+        "layer": 1,
+        "labels": {
+          "d08f75b5d9ed49909153051eda3edc5e": 1,
+          "0df80ee518144dccbb9daab9c6ca8d02": 0,
+          "10973fe3b36544a582b81b4c0b65153d": 1,
+          "eba2fc6ea27f412b9f823c418bf0e941": 0
+        },
+        "steps": 4,
+        "features": 16,
+        "seed": 42
+      },
+      "plugin": {
+        "algorithm": "tuned_lens",
+        "version": "1",
+        "requires": "captured residuals",
+        "protocol": "1",
+        "scope": "one snapshot and layer",
+        "backend": "PyTorch",
+        "input_schema": "Fit"
+      },
+      "metrics": {
+        "method": "Tuned Lens / residual plus trained affine translator; full-vocabulary KL teacher",
+        "teacher_snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "holdout_estimates": {
+          "10973fe3b36544a582b81b4c0b65153d": {
+            "position": 7,
+            "top": [
+              {
+                "id": 7044,
+                "text": "这",
+                "p": 0.0798899233341217
+              },
+              {
+                "id": 272,
+                "text": "\n",
+                "p": 0.07006705552339554
+              },
+              {
+                "id": 2,
+                "text": "<eos>",
+                "p": 0.06253521889448166
+              },
+              {
+                "id": 2522,
+                "text": "好",
+                "p": 0.041188959032297134
+              },
+              {
+                "id": 2326,
+                "text": "在",
+                "p": 0.032718539237976074
+              },
+              {
+                "id": 6700,
+                "text": "请",
+                "p": 0.03223424404859543
+              },
+              {
+                "id": 3011,
+                "text": "当",
+                "p": 0.028955742716789246
+              },
+              {
+                "id": 4065,
+                "text": "此",
+                "p": 0.028184467926621437
+              }
+            ],
+            "other": 0.6242258548736572,
+            "entropy": 4.617554664611816
+          },
+          "eba2fc6ea27f412b9f823c418bf0e941": {
+            "position": 7,
+            "top": [
+              {
+                "id": 7044,
+                "text": "这",
+                "p": 0.09496621042490005
+              },
+              {
+                "id": 2,
+                "text": "<eos>",
+                "p": 0.06340101361274719
+              },
+              {
+                "id": 272,
+                "text": "\n",
+                "p": 0.04713770002126694
+              },
+              {
+                "id": 2522,
+                "text": "好",
+                "p": 0.041852034628391266
+              },
+              {
+                "id": 2326,
+                "text": "在",
+                "p": 0.037249501794576645
+              },
+              {
+                "id": 6700,
+                "text": "请",
+                "p": 0.0313362218439579
+              },
+              {
+                "id": 2524,
+                "text": "如",
+                "p": 0.03097279742360115
+              },
+              {
+                "id": 4065,
+                "text": "此",
+                "p": 0.028696393594145775
+              }
+            ],
+            "other": 0.6243881285190582,
+            "entropy": 4.5495734214782715
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "evaluation": "e93cb06589d04154b0d9c6316cb61154",
+    "spec": {
+      "model": "tiny",
+      "compare_model": "ck-c6f3c35ec78d440eac079d076ed01250",
+      "prompts": [
+        "山川",
+        "树木"
+      ],
+      "completions": [
+        "相连。",
+        "生长。"
+      ],
+      "seed": 42
+    },
+    "samples": [
+      {
+        "model": "tiny",
+        "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "scores": [
+          {
+            "prompt": "山川",
+            "completion": "相连。",
+            "tokens": [
+              5037,
+              7048,
+              739
+            ],
+            "prefix": [
+              1,
+              2783,
+              2866
+            ],
+            "mean_nll": 5.935937881469727,
+            "top1": 0.0
+          },
+          {
+            "prompt": "树木",
+            "completion": "生长。",
+            "tokens": [
+              4851,
+              7486,
+              739
+            ],
+            "prefix": [
+              1,
+              3866,
+              3758
+            ],
+            "mean_nll": 4.363166332244873,
+            "top1": 0.0
+          }
+        ],
+        "mean_prompt_nll": 5.1495521068573
+      },
+      {
+        "model": "ck-c6f3c35ec78d440eac079d076ed01250",
+        "snapshot": "bf1376c60a69061cd227d49129aedb9a5069c7aeae874d537f15889d7df9ffd5",
+        "scores": [
+          {
+            "prompt": "山川",
+            "completion": "相连。",
+            "tokens": [
+              5037,
+              7048,
+              739
+            ],
+            "prefix": [
+              1,
+              2783,
+              2866
+            ],
+            "mean_nll": 5.919336318969727,
+            "top1": 0.0
+          },
+          {
+            "prompt": "树木",
+            "completion": "生长。",
+            "tokens": [
+              4851,
+              7486,
+              739
+            ],
+            "prefix": [
+              1,
+              3866,
+              3758
+            ],
+            "mean_nll": 4.433201313018799,
+            "top1": 0.0
+          }
+        ],
+        "mean_prompt_nll": 5.176268815994263
+      }
+    ],
+    "comparison": {
+      "n": 2,
+      "unit": "prompt",
+      "mean_delta_nll": 0.02671670913696289,
+      "bootstrap95": [
+        -0.0166015625,
+        0.07003498077392578
+      ]
+    }
+  },
+  "mlflow": {
+    "tracking_id": "dd477e5898424ebabc9b657320720dfd",
+    "experiment": "1",
+    "source_run": "d08f75b5d9ed49909153051eda3edc5e"
+  },
+  "cancelled": "2ba6ec8c895c47cab1205bbbbe6d0158",
+  "no_op_after_cancel": true,
+  "export_verified_files": 42,
+  "event_resume": true
+}

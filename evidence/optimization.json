@@ -1,0 +1,84 @@
+{
+  "projection": [
+    {
+      "model": "tiny",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "run": "ea0617c6b57043dd98e9f8a71aa2e405",
+      "layer": 0,
+      "positions": 128,
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "max_summary_error": 2.9802322387695312e-08,
+      "max_error_by_field": {
+        "top_probability": 0.0,
+        "p": 0.0,
+        "other": 2.9802322387695312e-08,
+        "entropy": 0.0
+      },
+      "matching_top8_ids_and_target_ranks": true,
+      "median_seconds": {
+        "upstream_scalar": 0.020474799996009097,
+        "integrated": 0.009695799992186949
+      },
+      "speedup": 2.111718477331222,
+      "repetitions": 7
+    },
+    {
+      "model": "qwen",
+      "snapshot": "5fc63b55fbdb1d86eee448413473fe2770ff74c714eba19a81cfbe3ed6505df1",
+      "run": "56c62eaac6e1447eb3d263af5d5895d6",
+      "layer": 0,
+      "positions": 5,
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "max_summary_error": 4.291534423828125e-06,
+      "max_error_by_field": {
+        "top_probability": 1.0728836059570312e-06,
+        "p": 1.1641532182693481e-10,
+        "other": 5.960464477539062e-07,
+        "entropy": 4.291534423828125e-06
+      },
+      "matching_top8_ids_and_target_ranks": true,
+      "median_seconds": {
+        "upstream_scalar": 0.04306229998474009,
+        "integrated": 0.01170760000240989
+      },
+      "speedup": 3.6781492343329254,
+      "repetitions": 7
+    },
+    {
+      "model": "gemma3-4b",
+      "snapshot": "1d8b2e97611f71edbf4e802bd56c1620539fd5c63c420829e28bd7a3af00bd78",
+      "run": "c4409facdd004ec79548cd36321f8e7b",
+      "layer": 17,
+      "positions": 6,
+      "device": "cpu",
+      "dtype": "torch.bfloat16",
+      "max_summary_error": 1.9073486328125e-06,
+      "max_error_by_field": {
+        "top_probability": 0.0,
+        "p": 0.0,
+        "other": 2.9802322387695312e-08,
+        "entropy": 1.9073486328125e-06
+      },
+      "matching_top8_ids_and_target_ranks": true,
+      "median_seconds": {
+        "upstream_scalar": 0.1490277000120841,
+        "integrated": 0.1391167999827303
+      },
+      "speedup": 1.0712415756442364,
+      "repetitions": 7
+    }
+  ],
+  "colors": {
+    "model": "granite-moe",
+    "run": "f8e21c92ec964ecbb1a71ff4094ff603",
+    "layer": 1,
+    "old_bytes": 1572864,
+    "new_bytes": 65536,
+    "reduction": 0.9583333333333334,
+    "raw_and_standardized_equal_including_nan": true,
+    "full_median_seconds": 0.01680579999811016,
+    "compact_median_seconds": 0.005082900024717674
+  }
+}

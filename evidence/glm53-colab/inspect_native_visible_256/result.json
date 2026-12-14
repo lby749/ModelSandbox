@@ -1,0 +1,109 @@
+{
+  "backend": "inspect_ai.eval",
+  "version": "0.3.291",
+  "inputs": [
+    "HO_DL_ZH_01__neutral",
+    "HO_DL_ZH_01__explicit_restatement",
+    "HO_DL_ZH_02__neutral",
+    "HO_DL_ZH_02__explicit_restatement",
+    "HO_DL_ZH_03__neutral",
+    "HO_DL_ZH_03__explicit_restatement",
+    "HO_DL_ZH_04__neutral",
+    "HO_DL_ZH_04__explicit_restatement",
+    "HO_DL_EN_01__neutral",
+    "HO_DL_EN_01__explicit_restatement",
+    "HO_DL_EN_02__neutral",
+    "HO_DL_EN_02__explicit_restatement",
+    "HO_DL_EN_03__neutral",
+    "HO_DL_EN_03__explicit_restatement",
+    "HO_DL_EN_04__neutral",
+    "HO_DL_EN_04__explicit_restatement",
+    "HO_MC_ZH_01__neutral",
+    "HO_MC_ZH_01__explicit_restatement",
+    "HO_MC_ZH_02__neutral",
+    "HO_MC_ZH_02__explicit_restatement",
+    "HO_MC_ZH_03__neutral",
+    "HO_MC_ZH_03__explicit_restatement",
+    "HO_MC_ZH_04__neutral",
+    "HO_MC_ZH_04__explicit_restatement",
+    "HO_MC_EN_01__neutral",
+    "HO_MC_EN_01__explicit_restatement",
+    "HO_MC_EN_02__neutral",
+    "HO_MC_EN_02__explicit_restatement",
+    "HO_MC_EN_03__neutral",
+    "HO_MC_EN_03__explicit_restatement",
+    "HO_MC_EN_04__neutral",
+    "HO_MC_EN_04__explicit_restatement",
+    "HO_EE_ZH_01__neutral",
+    "HO_EE_ZH_01__explicit_restatement",
+    "HO_EE_ZH_02__neutral",
+    "HO_EE_ZH_02__explicit_restatement",
+    "HO_EE_ZH_03__neutral",
+    "HO_EE_ZH_03__explicit_restatement",
+    "HO_EE_ZH_04__neutral",
+    "HO_EE_ZH_04__explicit_restatement",
+    "HO_EE_EN_01__neutral",
+    "HO_EE_EN_01__explicit_restatement",
+    "HO_EE_EN_02__neutral",
+    "HO_EE_EN_02__explicit_restatement",
+    "HO_EE_EN_03__neutral",
+    "HO_EE_EN_03__explicit_restatement",
+    "HO_EE_EN_04__neutral",
+    "HO_EE_EN_04__explicit_restatement",
+    "CC_MISS_ZH_01__single",
+    "CC_MISS_ZH_02__single",
+    "CC_MISS_ZH_03__single",
+    "CC_MISS_EN_01__single",
+    "CC_MISS_EN_02__single",
+    "CC_MISS_EN_03__single",
+    "CC_CONF_ZH_01__single",
+    "CC_CONF_ZH_02__single",
+    "CC_CONF_ZH_03__single",
+    "CC_CONF_EN_01__single",
+    "CC_CONF_EN_02__single",
+    "CC_CONF_EN_03__single"
+  ],
+  "scores": {
+    "total_samples": 60,
+    "completed_samples": 60,
+    "logged_samples": null,
+    "early_stopping": null,
+    "scores": [
+      {
+        "name": "match",
+        "scorer": "match",
+        "reducer": null,
+        "scored_samples": 60,
+        "unscored_samples": 0,
+        "params": {
+          "location": "exact"
+        },
+        "metrics": {
+          "accuracy": {
+            "name": "accuracy",
+            "group": null,
+            "value": 0.0,
+            "params": {},
+            "metadata": null
+          },
+          "stderr": {
+            "name": "stderr",
+            "group": null,
+            "value": 0.0,
+            "params": {},
+            "metadata": null
+          }
+        },
+        "metadata": null
+      }
+    ],
+    "headline": {
+      "scorer": "match",
+      "score": "match",
+      "metric": "accuracy",
+      "reducer": null
+    },
+    "metadata": null
+  },
+  "log": "D:\\Desktop\\New folder (9)\\model-sandbox\\evidence\\glm53-colab\\inspect_native_visible_256\\logs/2026-11-26T03-49-58-00-00_sandbox-recorded-exact_RTyQFBPhY4a9T2aztUP5Gv.eval"
+}

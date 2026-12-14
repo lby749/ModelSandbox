@@ -1,0 +1,357 @@
+{
+  "auto": {
+    "run": "b13130cc13ac4e54b42f3ef6772767a2",
+    "actual": "TransformerLens TransformerBridge; full-prefix recompute",
+    "comparison": {
+      "target": 18493,
+      "before": 0.032146625220775604,
+      "after": 0.032146625220775604,
+      "delta": 0.0,
+      "total_variation": 0.0,
+      "first_divergence": null,
+      "position": 4
+    }
+  },
+  "nnsight": {
+    "run": "67691c2fed244f3484df3c1146a95ca9",
+    "actual": "NNsight.trace; full-prefix recompute",
+    "comparison": {
+      "target": 18493,
+      "before": 0.032146625220775604,
+      "after": 0.032146625220775604,
+      "delta": 0.0,
+      "total_variation": 0.0,
+      "first_divergence": null,
+      "position": 4
+    }
+  },
+  "model_edit": {
+    "checkpoint": "ck-ef8f05fa15a34623970ca5169f8941b6",
+    "backend": "EasyEdit.apply_ft_to_model",
+    "source_snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "spec": {
+      "model": "tiny-bpe",
+      "prompt": "河流流向",
+      "target_new": "大海",
+      "controls": [
+        "山脉的高度"
+      ],
+      "layer": 1,
+      "steps": 2,
+      "lr": 0.0001
+    },
+    "resumable": false,
+    "metrics": [
+      {
+        "prompt": "河流流向",
+        "total_variation": 0.06499417871236801
+      },
+      {
+        "prompt": "山脉的高度",
+        "total_variation": 0.010610481724143028
+      }
+    ]
+  },
+  "model_compress": {
+    "backend": "llmcompressor.oneshot",
+    "version": "0.15.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "5.21.0",
+    "recipe": "W8A16",
+    "targets": [
+      "lm_head"
+    ],
+    "snapshot": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\compressed-models\\236d70b63e944ba59856556d7d0573b2\\snapshot",
+    "weight_sha256": {
+      "model.safetensors": "d64d0b5cbd7c9687723d7092292ff6366612314104dadb2b7ec647e99b1324a4"
+    },
+    "original_bytes": 40205240,
+    "compressed_bytes": 33979480,
+    "prompt_total_variation": [
+      0.02129889465868473,
+      0.023168478161096573
+    ]
+  },
+  "benchmark_run": {
+    "job": "f77d90d19f1b4957bf74fdaeae69a507",
+    "backend": "lm_eval.simple_evaluate",
+    "task": "arc_easy",
+    "limit": 4,
+    "snapshot": "97ad1c8a40fca1158fd6f48b5716188c947d366491d018d0ba19800234fe51fa",
+    "dataset_revision": "210d026faf9955653af8916fad021475a3f00453",
+    "results": {
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 4,
+        "acc,none": 0.0,
+        "acc_stderr,none": "N/A",
+        "acc_norm,none": 0.0,
+        "acc_norm_stderr,none": "N/A"
+      }
+    },
+    "samples": {
+      "arc_easy": {
+        "original": 2376,
+        "effective": 4
+      }
+    }
+  },
+  "dose_search": {
+    "search": "e8e8ab5b9e254d4b9cb33892fde9c960",
+    "backend": "optuna.samplers.TPESampler",
+    "best_dose": 0.06117351121058823,
+    "discovery_score": 4.482427158336577e-07,
+    "trials": [
+      {
+        "dose": -0.4106699946257806,
+        "value": 4.460748783685631e-07
+      },
+      {
+        "dose": 0.06117351121058823,
+        "value": 4.482427158336577e-07
+      }
+    ],
+    "verification": {
+      "study": "14f228a88d9f43c083face633c9d3243",
+      "snapshot": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+      "spec": {
+        "model": "tiny",
+        "address": "L0N1",
+        "prompts": [
+          "群山",
+          "河流"
+        ],
+        "holdout": [
+          "平原"
+        ],
+        "target": 3,
+        "doses": [
+          0.06117351121058823
+        ],
+        "seed": 17,
+        "max_forwards": 2000
+      },
+      "address": {
+        "address": "L0N1",
+        "snapshot_id": "6366887836b6fcd0b264db69c873a00e478b10d91365bb5b8b4a7e77a526effb",
+        "layer": 0,
+        "channel": 1,
+        "flat_channel": 1,
+        "expert": null,
+        "module_path": "transformer.h.0.mlp.c_proj",
+        "tensor_stage": "post_gelu",
+        "adapter": "eager-native-v1",
+        "index_base": 0
+      },
+      "control": 853,
+      "stats": [
+        {
+          "split": "discovery",
+          "dose": 0.06117351121058823,
+          "n": 2,
+          "unit": "prompt",
+          "mean_delta": 2.8273916541365907e-10,
+          "bootstrap95": [
+            1.0476242096046917e-10,
+            4.6071590986684896e-10
+          ]
+        },
+        {
+          "split": "holdout",
+          "dose": 0.06117351121058823,
+          "n": 1,
+          "unit": "prompt",
+          "mean_delta": 1.8033574633591343e-10,
+          "bootstrap95": null
+        }
+      ],
+      "profile": {
+        "low": [
+          {
+            "prompt": "河流",
+            "split": "discovery",
+            "activation": -0.14420533180236816,
+            "position": 2,
+            "grad_x_activation": -3.679543806356378e-05,
+            "delta": 2.4726887204451486e-10
+          },
+          {
+            "prompt": "平原",
+            "split": "holdout",
+            "activation": -0.0947517529129982,
+            "position": 2,
+            "grad_x_activation": 0.00013592411414720118,
+            "delta": 2.79285927717865e-10
+          },
+          {
+            "prompt": "群山",
+            "split": "discovery",
+            "activation": 0.2340320199728012,
+            "position": 2,
+            "grad_x_activation": 0.0017678330186754465,
+            "delta": -1.7586785361345392e-09
+          }
+        ],
+        "high": [
+          {
+            "prompt": "群山",
+            "split": "discovery",
+            "activation": 0.2340320199728012,
+            "position": 2,
+            "grad_x_activation": 0.0017678330186754465,
+            "delta": -1.7586785361345392e-09
+          },
+          {
+            "prompt": "平原",
+            "split": "holdout",
+            "activation": -0.0947517529129982,
+            "position": 2,
+            "grad_x_activation": 0.00013592411414720118,
+            "delta": 2.79285927717865e-10
+          },
+          {
+            "prompt": "河流",
+            "split": "discovery",
+            "activation": -0.14420533180236816,
+            "position": 2,
+            "grad_x_activation": -3.679543806356378e-05,
+            "delta": 2.4726887204451486e-10
+          }
+        ],
+        "negative": [
+          {
+            "prompt": "河流",
+            "split": "discovery",
+            "activation": -0.14420533180236816,
+            "position": 2,
+            "grad_x_activation": -3.679543806356378e-05,
+            "delta": 2.4726887204451486e-10
+          },
+          {
+            "prompt": "平原",
+            "split": "holdout",
+            "activation": -0.0947517529129982,
+            "position": 2,
+            "grad_x_activation": 0.00013592411414720118,
+            "delta": 2.79285927717865e-10
+          }
+        ],
+        "near_zero": [
+          {
+            "prompt": "平原",
+            "split": "holdout",
+            "activation": -0.0947517529129982,
+            "position": 2,
+            "grad_x_activation": 0.00013592411414720118,
+            "delta": 2.79285927717865e-10
+          },
+          {
+            "prompt": "河流",
+            "split": "discovery",
+            "activation": -0.14420533180236816,
+            "position": 2,
+            "grad_x_activation": -3.679543806356378e-05,
+            "delta": 2.4726887204451486e-10
+          },
+          {
+            "prompt": "群山",
+            "split": "discovery",
+            "activation": 0.2340320199728012,
+            "position": 2,
+            "grad_x_activation": 0.0017678330186754465,
+            "delta": -1.7586785361345392e-09
+          }
+        ],
+        "sample_unit": "提示末位置"
+      },
+      "provenance": "target-token logit gradient × activation; probability changes from paired real forwards",
+      "rows": 12,
+      "file": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\studies\\14f228a88d9f43c083face633c9d3243\\evidence.parquet"
+    }
+  },
+  "inspect_evaluation": {
+    "backend": "inspect_ai.eval",
+    "version": "0.3.291",
+    "inputs": [
+      "f7a9cb46c3d84dacb401ca913abbafe7"
+    ],
+    "scores": {
+      "total_samples": 1,
+      "completed_samples": 1,
+      "logged_samples": null,
+      "early_stopping": null,
+      "scores": [
+        {
+          "name": "match",
+          "scorer": "match",
+          "reducer": null,
+          "scored_samples": 1,
+          "unscored_samples": 0,
+          "params": {
+            "location": "exact"
+          },
+          "metrics": {
+            "accuracy": {
+              "name": "accuracy",
+              "group": null,
+              "value": 0.0,
+              "params": {},
+              "metadata": null
+            },
+            "stderr": {
+              "name": "stderr",
+              "group": null,
+              "value": 0.0,
+              "params": {},
+              "metadata": null
+            }
+          },
+          "metadata": null
+        }
+      ],
+      "headline": {
+        "scorer": "match",
+        "score": "match",
+        "metric": "accuracy",
+        "reducer": null
+      },
+      "metadata": null
+    },
+    "log": "D:\\Desktop\\New folder (9)\\model-sandbox\\state\\inspect\\2015c46714564261a77277837014ee01\\logs/2026-11-20T17-46-39-00-00_sandbox-recorded-exact_5MJ5RSWpTWvKeoRAo9BmxF.eval"
+  },
+  "tools": [
+    "model_list",
+    "model_load",
+    "intervention_validate",
+    "job_pause",
+    "model_inspect",
+    "neuron_resolve",
+    "experiment_run",
+    "activation_query",
+    "lens_decode",
+    "explanation_evidence",
+    "experiment_compare",
+    "training_submit",
+    "inspect_evaluation",
+    "dose_search",
+    "model_edit",
+    "model_compress",
+    "benchmark_run",
+    "plugin_list",
+    "plugin_run",
+    "checkpoint_compare",
+    "explanation_record",
+    "tuned_lens_decode",
+    "evaluation_run",
+    "analyzer_fit",
+    "alignment_submit",
+    "experiment_sweep",
+    "checkpoint_inspect",
+    "job_status",
+    "job_cancel",
+    "scene_read",
+    "replay_seek",
+    "artifact_export"
+  ]
+}

@@ -1,0 +1,7 @@
+.canvases{display:flex;height:100%;width:100%}
+.canvases>div{flex:1;min-width:0;height:100%;position:relative}
+.canvases>div+div{border-left:1px solid #53687a}
+.canvases>div>b{position:absolute;bottom:12px;left:12px;color:#b8d2ca}
+.legend select{width:auto;margin:0 0 0 auto;font-size:11px;max-width:48%}
+.research-result{max-height:34vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.token-profile{display:flex;gap:2px;flex-wrap:wrap;padding:7px 0}.token-profile button{min-height:22px;padding:2px 4px}
