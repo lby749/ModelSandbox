@@ -1,8 +1,12 @@
 # ModelSandbox
 
-[中文说明](README.zh-CN.md) · [Examples](examples/) · [Desktop](desktop/) · [Cloud](cloud/) · [Documentation](docs/) · [Evidence](evidence/)
+[GitHub Release / 版本发布页](https://github.com/lby749/ModelSandbox/releases/tag/engineering-2026-12-14) · [ATLAS bilingual papers / ATLAS 双语论文](https://github.com/lby749/ATLAS/releases/tag/preprint-2026-12-14) · [中文使用说明](README.zh-CN.md)
 
-Inspect activations, compare interventions and explore expert routing. The browser, Python SDK and MCP interface share experiment state, weight snapshots and background jobs.
+ModelSandbox is the observation and experiment workbench for ATLAS. It supports inspecting activation traces and expert routing, comparing baseline and intervention runs, and keeping experiment state and records accessible through a web workbench, Python SDK and MCP interface. The repository documents Windows setup, integrations and acceptance evidence. Model weights and the local virtual environment are separate.
+
+ModelSandbox 是 ATLAS 的观测与实验工作台，用于查看激活轨迹和专家路由、比较干预前后的运行，并通过网页工作台、Python SDK 和 MCP 访问实验状态及记录。仓库提供 Windows 启动说明、框架集成和验收记录，模型权重与本地虚拟环境另行准备。
+
+[Examples / 示例](examples/) · [Integration guide / 框架集成](docs/research/direct_integrations.md) · [Calibration notes / 校准说明](docs/research/calibration_recipes.md) · [Rendering benchmarks / 渲染实测](docs/architecture/optimization.md)
 
 ## Start on Windows
 
