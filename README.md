@@ -1,6 +1,6 @@
 # ModelSandbox
 
-[GitHub Release / 版本发布页](https://github.com/lby749/ModelSandbox-Public/releases/tag/engineering-2026-12-14) · [ATLAS bilingual papers / ATLAS 双语论文](https://github.com/lby749/ATLAS-Public/releases/tag/preprint-2026-12-14) · [中文使用说明](README.zh-CN.md)
+[GitHub Release / 版本发布页](https://github.com/lby749/ModelSandbox/releases/tag/engineering-2026-12-14) · [ATLAS bilingual papers / ATLAS 双语论文](https://github.com/lby749/ATLAS/releases/tag/preprint-2026-12-14) · [中文使用说明](README.zh-CN.md)
 
 ModelSandbox is the observation and experiment workbench for ATLAS. It supports inspecting activation traces and expert routing, comparing baseline and intervention runs, and keeping experiment state and records accessible through a web workbench, Python SDK and MCP interface. The repository documents Windows setup, integrations and acceptance evidence. Model weights and the local virtual environment are separate.
 
